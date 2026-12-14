@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UX skúška sprievodca</title>
-<meta name="claude:search" content="Päťdňový študijný sprievodca na skúšku z používateľských rozhraní a UX. Každý deň má učivo k okruhom, úlohy na odškrtnutie a otázky na precvičenie s rozbaľovacími odpoveďami. Svetlá stránka s lištou dní a priebehom učenia, podobná študijnému zošitu alebo flashcards.">
+<meta name="claude:search" content="Päťdňový študijný sprievodca na skúšku z používateľských rozhraní a UX zostavený podľa slajdov predmetu. Každý deň má učivo k okruhom, úlohy na odškrtnutie a otázky na precvičenie s rozbaľovacími odpoveďami. Svetlá stránka s lištou dní a priebehom učenia, podobná študijnému zošitu alebo flashcards.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -49,11 +49,11 @@ mark{background:var(--y);color:var(--yink);padding:0 4px;border-radius:3px}
 </style>
 <header class="band hero"><div class="wrap">
 <h1>UX skúška za 5 dní: učivo a otázky</h1>
-<p>Moodle test z 12 okruhov a praktická úloha na vlastnom React a Figma projekte. Za každý deň si odškrtni úlohy a samotest, priebeh sa ukladá v tomto prehliadači.</p>
+<p>Skúška má 60 bodov: 30 za teóriu (Moodle test z 12 okruhov) a 30 za praktickú časť na vlastnom React a Figma projekte. Učivo je zostavené zo slajdov a cvičení predmetu, pri každom dni sú na ne odkazy. Odškrtnuté úlohy sa ukladajú v tomto prehliadači.</p>
 <div class="days" id="days">
-<a class="day" href="#den-1"><b>Deň 1</b><span>HCI, ľudský procesor, Norman (okruhy 1–2)</span><div class="bar"><i data-bar="1"></i></div><small data-cnt="1"></small></a>
+<a class="day" href="#den-1"><b>Deň 1</b><span>Štýly interakcie, procesor, Norman (okruhy 1–2)</span><div class="bar"><i data-bar="1"></i></div><small data-cnt="1"></small></a>
 <a class="day" href="#den-2"><b>Deň 2</b><span>UCD, výskum, modely, scenáre (3–5)</span><div class="bar"><i data-bar="2"></i></div><small data-cnt="2"></small></a>
-<a class="day" href="#den-3"><b>Deň 3</b><span>Prototypy, heuristiky, testovanie (6–8)</span><div class="bar"><i data-bar="3"></i></div><small data-cnt="3"></small></a>
+<a class="day" href="#den-3"><b>Deň 3</b><span>Prototypy, použiteľnosť, hodnotenie (6–8)</span><div class="bar"><i data-bar="3"></i></div><small data-cnt="3"></small></a>
 <a class="day" href="#den-4"><b>Deň 4</b><span>Layout, HTML/CSS, komponenty, React (9–11)</span><div class="bar"><i data-bar="4"></i></div><small data-cnt="4"></small></a>
 <a class="day" href="#den-5"><b>Deň 5</b><span>Unix a CLI (12), generálka, ťahák</span><div class="bar"><i data-bar="5"></i></div><small data-cnt="5"></small></a>
 </div>
@@ -82,20 +82,24 @@ nav.top a:hover,nav.top a:focus-visible{background:var(--soft);outline:none}
 <section class="band" id="ako"><div class="wrap">
 <h2>Pri každom okruhu: najprv prečítaj, potom napíš z hlavy</h2>
 <ol class="steps">
-<li><b>Prečítaj slajdy</b>Prednášky P a cvičenia C, na ktoré okruh odkazuje na Moodli. Tento sprievodca je zhrnutie, nie náhrada slajdov.</li>
+<li><b>Prelistuj slajdy</b>Odkazy sú v hlavičke každého dňa. Obrázky a príklady zo slajdov si pamätáš lepšie ako text.</li>
 <li><b>Zatvor a napíš</b>Z hlavy napíš kostru odpovede: pojmy, zoznamy a ku každému príklad.</li>
 <li><b>Porovnaj</b>Čo ti chýbalo, je presne to, čo musíš opakovať.</li>
 <li><b>Otázky</b>Odpovedz nahlas, až potom rozbaľ odpoveď. Pri chybe si otázku odškrtni až na druhý deň.</li>
 <li><b>Ráno zopakuj</b>Pred novým dňom si 15 minút bez pozerania zopakuj zoznamy z predošlého dňa.</li>
 </ol>
 <div class="warn">
-<h3>Na čo si dať pozor v podkladoch</h3>
+<h3>Pri nezhode vždy platia slajdy a cvičenia</h3>
+<p>Quizlety a spolužiakov dokument sa od slajdov a cvičení líšia v týchto bodoch:</p>
 <ul>
-<li>Spolužiakov dokument je podľa minuloročných okruhov. Chýba v ňom história a typy rozhraní, model ľudského procesora a zákony výkonu, dizajnové myslenie, analýza úloh, JavaScript a celý okruh 12. Tieto veci sú v sprievodcovi doplnené.</li>
-<li>Quizlety: 5 komponentov použiteľnosti podľa Nielsena je <b>naučiteľnosť, efektivita, zapamätateľnosť, chyby, spokojnosť</b>. Samotná použiteľnosť medzi nimi nie je. Skóre SUS 68 znamená priemer, nie „dobré UX“. Okruh 11 sa pýta na grafický vs <b>softvérový</b> komponent, nie systémový. Okruh 4 pozná model interakcie, nie behaviorálny model.</li>
-<li>Údaje označené <mark>over</mark> si skontroluj v slajdoch. Rôzne zdroje uvádzajú rôzne čísla a platia tie z prednášky.</li>
+<li><b>Normanove princípy:</b> prednáška má dva zoznamy. Kľúčové pojmy z P1 sú označovače, umožnenia, obmedzenia, mapovanie, spätná väzba a štandardy. Siedmimi princípmi návrhu z P3 sú vedomosti vo svete aj v hlave, zjednodušenie úloh, zviditeľnenie, mapovanie, obmedzenia, návrh pre chyby a štandardizácia. Quizlet má len prvý zoznam a bez štandardov.</li>
+<li><b>História rozhraní:</b> v P2 je to 9 štýlov interakcie (dávkové, riadkové, celoobrazovkové, formuláre, menu, GUI, objektovo-orientované, nové alternatívy, AI), nie časová os.</li>
+<li><b>Počty účastníkov:</b> prednáška uvádza len ~5 na cieľovú skupinu a iteráciu pri kvalitatívnom teste. Pri ostatných metódach hovorí „podľa presnosti, rozsahu a otázky“. Čísla 20, 15 a 39 sú z NN/g, nie zo slajdov.</li>
+<li><b>SUS:</b> 68 je priemer, nie „dobré UX“, a skóre nie je percento. Slajdy majú vzorec (X + Y) × 2,5.</li>
+<li><b>Použiteľnosť:</b> 5 zložiek je naučiteľnosť, efektívnosť, zapamätateľnosť, chyby a spokojnosť. „Použiteľnosť“ sama medzi nimi nie je. Komponenty sú grafické vs <b>softvérové</b>, nie systémové.</li>
+<li><b>Okruh 12</b> u spolužiaka úplne chýba. Je v dni 5.</li>
 </ul>
-</div>
+</div></div>
 </div></section>
 
 <style>
@@ -130,98 +134,109 @@ details.q div p{margin:0 0 6px}
 
 <!-- ======================= DEŇ 1 ======================= -->
 <section class="band dayhead" id="den-1"><div class="wrap">
-<h2>Deň 1: HCI, ľudský procesor a Norman</h2>
-<div class="meta"><span><b>Okruhy</b> 1, 2</span><span><b>Zdroje</b> P1, P2, P3, P4, C1</span><span><b>Čas</b> 3–3,5 h</span></div>
+<h2>Deň 1: interakcia, ľudský procesor a Norman</h2>
+<div class="meta"><span><b>Okruhy</b> 1, 2</span><span><b>Slajdy</b> <a href="https://kurzy.kpi.fei.tuke.sk/ux/slides-2026/01.html">P1</a>, <a href="https://kurzy.kpi.fei.tuke.sk/ux/slides-2026/02.html">P2</a>, <a href="https://kurzy.kpi.fei.tuke.sk/ux/slides-2026/03.html">P3</a>, <a href="https://kurzy.kpi.fei.tuke.sk/ux/labs/01.html">C1</a></span><span><b>Čas</b> 3–3,5 h</span></div>
 </div></section>
 <section class="band okruh"><div class="wrap">
 <span class="tag">Okruh 1</span>
-<h3>HCI, UX a rozdiel medzi rozhraním a UI</h3>
-<p><b>HCI (Human-Computer Interaction)</b> je multidisciplinárny odbor (informatika, psychológia, dizajn, ergonómia), ktorý skúma interakciu človeka s počítačom. Cieľom je efektívna, bezchybná a uspokojivá interakcia. Normy: ISO 9241.</p>
-<p>Tri pohľady na interakciu:</p>
-<ul>
-<li><b>Inžinierstvo ľudských faktorov</b>: interakcia ako dvojica človek a stroj, ktorých súhra sa optimalizuje.</li>
-<li><b>Klasický kognitívny pohľad</b>: interakcia ako výmena informácií, optimalizuje sa presnosť a rýchlosť prenosu.</li>
-<li><b>Vtelená a situovaná interakcia</b>: interakcia vždy prebieha v konkrétnej situácii vo svete a podporuje sa činnosť v nej.</li>
-</ul>
-<p><b>UX (User Experience)</b> je celkový zážitok používateľa pred použitím, počas neho aj po ňom: emócie, vnímanie, očakávania, použiteľnosť, estetika. <b>UI</b> je to, čo používateľ vidí a ovláda. UX je teda širší pojem ako UI.</p>
-<p>Význam UX: vyššia spokojnosť, menej chýb, rýchlejšie učenie, nižšie náklady na podporu a opravy, lojalita. Vlastnosti dobrého UX (UX honeycomb, P. Morville): useful, usable, findable, credible, desirable, accessible, valuable.</p>
+<h3>HCI, UX a prečo na nich záleží</h3>
+<p><b>HCI (Human-Computer Interaction)</b> je odbor, ktorý skúma interakciu človeka s počítačom. Spája informatiku, psychológiu a dizajn. Predmet sa zaoberá analýzou potrieb používateľov, návrhom rozhrania zameraným na používateľa, testovaním použiteľnosti a implementáciou, najmä na webe ako nástroji rýchleho prototypovania.</p>
+<p><b>UX (User Experience)</b> je celkový zážitok používateľa s produktom pred použitím, počas neho aj po ňom: emócie, vnímanie, očakávania, použiteľnosť, estetika. <b>UI</b> je to, čo používateľ vidí a ovláda. UX je širší pojem ako UI.</p>
+<p><b>Prečo na UX záleží</b> (P1): ovplyvňuje dojem používateľa a jeho efektivitu a predchádza chybám. Príklad z prednášky je jadrová havária Three Mile Island (1979). Don Norman o nej povedal, že rozhrania velína sotva mohli byť mätúcejšie.</p>
+<p><b>Princíp Jefa Raskina</b> (The Human Interface): počítač nesmie poškodiť tvoju prácu ani nečinnosťou dopustiť, aby sa poškodila. Nesmie ti mrhať časom ani vyžadovať viac práce, než je nevyhnutné.</p>
 <ul>
 <li><b>Rozhranie</b> je akékoľvek miesto styku dvoch systémov (USB port, API, sieťový protokol).</li>
-<li><b>Používateľské rozhranie</b> je časť rozhrania, cez ktorú so systémom komunikuje <b>človek</b> (obrazovka, tlačidlá, príkazy, hlas).</li>
+<li><b>Používateľské rozhranie (UI)</b> je časť rozhrania, cez ktorú so systémom komunikuje <b>človek</b>. <b>GUI</b> je len jeden typ UI, grafický. UI môže byť aj textové, hlasové alebo fyzické. Prednáška to ilustruje rádiom Dietera Ramsa (T1000), ktoré má fyzické UI bez grafiky.</li>
 </ul>
-<h3>História a typy rozhraní</h3>
-<ol>
-<li>Dávkové spracovanie: štítkové karty, počas behu žiadna interakcia.</li>
-<li>Príkazový riadok (CLI): terminály, Unix.</li>
-<li>Celoobrazovkové textové rozhrania a menu.</li>
-<li>GUI a WIMP (Windows, Icons, Menus, Pointer): Xerox PARC Alto (1973), Apple Macintosh (1984), Windows.</li>
-<li>Web: hypertext, prehliadač.</li>
-<li>Mobil a dotyk: iPhone (2007), gestá.</li>
-<li>Prirodzené rozhrania (NUI): hlas, gestá, AR/VR, konverzačné rozhrania.</li>
-</ol>
-<p><b>Typy rozhraní:</b> príkazový riadok, menu, formulárové, priama manipulácia (GUI), dotykové, hlasové a konverzačné, gestické, VR/AR.</p>
-<p><b>Typy komponentov</b> (<mark>over</mark> v P2): vstupné (tlačidlo, textové pole, checkbox, prepínač, posuvník), navigačné (menu, záložky, breadcrumbs, stránkovanie), informačné (tooltip, notifikácia, progress bar, badge) a kontajnery (karta, modálne okno, panel, akordeón).</p>
+
+<h3>Štýly interakcie: história a typy rozhraní (P2)</h3>
+<p>Prednáška preberá históriu ako postupnosť štýlov interakcie. Tento zoznam sa uč v poradí:</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Štýl</th><th>Podstata</th><th>Príklad, poznámka</th></tr></thead><tbody>
+<tr><td>1. Dávkové systémy</td><td>bez interaktivity: zadáš sadu úloh, výsledok dostaneš neskôr</td><td>děrné štítky. Odporúčanie: dať možnosť sledovať stav a prerušiť alebo zmeniť úlohy</td></tr>
+<tr><td>2. Riadkové rozhrania</td><td>otázka–odpoveď (počítač vedie krok za krokom) a jazyk príkazov (zložité príkazy, história)</td><td>výzva „Zadaj meno“, CLI</td></tr>
+<tr><td>3. Celoobrazovkové rozhrania</td><td>funkčné klávesy, rýchle, dobré ako doplnok skratiek</td><td>Norton Commander</td></tr>
+<tr><td>4. Formuláre</td><td>viac položiek naraz viditeľných a editovateľných</td><td>vyhľadávací dialóg v Turbo Pascale</td></tr>
+<tr><td>5. Menu</td><td>nemusíš si pamätať príkazy, ale hierarchia môže mýliť. Môže byť textové aj zvukové</td><td>menu fotoaparátu</td></tr>
+<tr><td>6. GUI</td><td>WIMP (Windows, Icons, Menus, Pointing device) a priama manipulácia (drag-and-drop, priblíženie dvoma prstami)</td><td>Macintosh, Windows</td></tr>
+<tr><td>7. „Objektovo-orientované“ rozhrania</td><td>ikony ako symboly objektov a akcií, kontextové menu</td><td>nájsť dobrý symbol je často veľmi ťažké</td></tr>
+<tr><td>8. Nové alternatívy</td><td>dotyk, virtuálna a zmiešaná realita, hlasové ovládanie, prirodzený jazyk</td><td>Kinect (rozpoznávanie tela a tváre)</td></tr>
+<tr><td>9. Éra AI</td><td>konverzačné rozhrania, jazykové modely</td><td></td></tr>
+</tbody></table></div>
+<p><b>Typy mapovania symbolov (ikon):</b> <b>podobnosť</b> (papier = súbor), <b>analógia</b> (nožnice = vystrihnúť), <b>metafora</b> (kôš = odpadky), <b>ľubovoľné</b> (krížik = odstrániť).</p>
+<p><b>Typy komponentov</b> sa v prednáške ukazujú cez štýly interakcie: príkazový riadok, funkčné klávesy, formulárové polia, menu, okná, ikony, ukazovateľ. V cvičeniach k tomu pribudli komponenty zo Simple Design System vo Figme: tlačidlá, karty, pill komponenty, prepínače a kolotoč.</p>
 
 <span class="tag" style="margin-top:34px">Okruh 2</span>
-<h3>Model ľudského procesora</h3>
-<p>Card, Moran a Newell (1983) opisujú človeka ako systém troch procesorov a pamätí.</p>
-<div class="scroll"><table class="stack"><thead><tr><th>Časť</th><th>Cyklus (<mark>over</mark>)</th><th>Čo robí</th></tr></thead><tbody>
-<tr><td>Percepčný procesor</td><td>~100 ms (50–200)</td><td>vníma podnety, ukladá ich do zrakovej a sluchovej pamäte</td></tr>
-<tr><td>Kognitívny procesor</td><td>~70 ms (25–170)</td><td>rozhoduje a porovnáva s pamäťou</td></tr>
-<tr><td>Motorický procesor</td><td>~70 ms (30–100)</td><td>vykoná pohyb</td></tr>
-</tbody></table></div>
-<p>Pamäte: zraková (~200 ms), sluchová (~1,5 s), pracovná (7 ± 2 položky podľa Millera, rýchlo zabúda), dlhodobá (prakticky neobmedzená). Pre UI z toho vyplýva nepreťažovať pracovnú pamäť: rozpoznávanie namiesto spomínania a zoskupovanie (chunking).</p>
+<h3>Model ľudského procesora (Card a kol.)</h3>
+<p>Človek sa v tomto modeli chápe ako systém procesorov (vnemový, kognitívny, motorický) a pamätí. Rôzne kanály (zmysly) majú rôznu kapacitu pamäte, rýchlosť spracovania a spôsob kódovania. Prednáška uvádza štyri princípy:</p>
+<ol>
+<li><b>P1, variabilná rýchlosť vnemového procesora:</b> čím intenzívnejší podnet, tým kratší cyklus vnímania.</li>
+<li><b>P2, špecifickosť kódovania:</b> čím špecifickejšie sa informácia zakóduje, tým lepšie sa uloží a tým rýchlejšie sa vyhľadá (viac a špecifickejších vyhľadávacích stôp). Príklad: ikona v menu pomáha zapamätať si položku.</li>
+<li><b>P3, diskriminačný princíp:</b> náročnosť vybavenia z pamäte závisí od počtu kandidátov v pamäti v pomere k počtu vyhľadávacích stôp. Tlačidlo s ikonou a textom sa nájde ľahšie ako bez ikony.</li>
+<li><b>P4, variabilná rýchlosť kognitívneho procesora:</b> cyklus sa skracuje s väčším úsilím a s praxou. Procesor rozpoznáva paralelne a vykonáva sériovo, preto zvládneme vnímať veľa vecí naraz, ale robiť len jednu. Používateľa pri akcii nerušíme.</li>
+</ol>
+<p>Ľudský výkon sa podľa modelu hodnotí cez vnímanie (rýchlosť, presnosť), motorické schopnosti, jednoduché rozhodovanie a učenie. Na zapamätanie navyše, hoci na slajdoch nie sú: typické cykly sú vnemový ~100 ms, kognitívny ~70 ms a motorický ~70 ms a pracovná pamäť má 7 ± 2 položky (Miller).</p>
 <h3>Zákony ľudského výkonu</h3>
 <ul>
-<li><b>Fittsov zákon:</b> <span class="formula">T = a + b·log₂(D/W + 1)</span>. Veľké a blízke ciele sú rýchlejšie. Okraje a rohy obrazovky sú „nekonečne veľké“, preto je menu na Macu hore a Štart vľavo dole.</li>
-<li><b>Hickov-Hymanov zákon:</b> <span class="formula">T = b·log₂(n + 1)</span>. Čím viac možností, tým dlhšie rozhodovanie. Preto treba menu zoskupovať a skracovať.</li>
-<li><b>Zákon praxe:</b> <span class="formula">Tₙ = T₁·n<sup>−a</sup></span>. Čas klesá s opakovaním, na začiatku rýchlo, potom pomalšie.</li>
+<li><b>Fittsov zákon (1954):</b> čas presunu ruky alebo myši k cieľu rastie so vzdialenosťou D a klesá s veľkosťou cieľa W. Záver z prednášky: cieľ nemôže byť zároveň veľký aj blízko, preto treba zvoliť, čo je dôležité. Okraje a rohy obrazovky fungujú ako „nekonečne veľké“ ciele. Vzorec na slajdoch nie je, pre istotu: <span class="formula">T = a + b·log₂(D/W + 1)</span>.</li>
+<li><b>Hickov zákon:</b> čas rozhodovania rastie s neistotou. Rozhodovanie je ťažšie, keď je viac možností alebo menej informácií. Preto treba menu skracovať, zoskupovať a zvýrazňovať odporúčanú voľbu.</li>
+<li><b>Pamäť, kognitívna záťaž a motorika</b> sú podľa osnovy P3 tri oblasti zákonov výkonu. Nepreťažovať pamäť (rozpoznávanie namiesto spomínania), znižovať kognitívnu záťaž a robiť ciele dostatočne veľké.</li>
 </ul>
-<p>Faktory ľudského výkonu: vnímanie, pozornosť (človek robí jednu vec naraz, nerušiť ho), pamäť, kognitívna záťaž, motorika, učenie a zabúdanie, chyby, únava a stres, vek a špeciálne potreby.</p>
-<h3>Normanove princípy</h3>
-<div class="scroll"><table class="stack"><thead><tr><th>Princíp</th><th>Význam</th><th>Príklad</th></tr></thead><tbody>
-<tr><td>Viditeľnosť</td><td>dostupné funkcie musia byť vidieť</td><td>tlačidlá vo výťahu, viditeľné menu</td></tr>
-<tr><td>Spätná väzba</td><td>systém reaguje na každú akciu</td><td>loader, „Uložené“, zmena farby tlačidla</td></tr>
-<tr><td>Obmedzenia</td><td>zabránia nesprávnej akcii (fyzické, logické, kultúrne)</td><td>USB ide len jedným smerom, neaktívne „Odoslať“</td></tr>
-<tr><td>Mapovanie</td><td>jasný vzťah medzi ovládačom a efektom</td><td>ovládače šporáka rozmiestnené ako platne</td></tr>
-<tr><td>Konzistencia</td><td>podobné veci fungujú podobne</td><td>Ctrl+C všade kopíruje</td></tr>
-<tr><td>Affordance</td><td>čo sa s objektom vôbec dá urobiť</td><td>tlačidlo sa dá stlačiť, posuvník ťahať</td></tr>
-<tr><td>Signifiers</td><td>znak, ktorý ukazuje kde a ako konať</td><td>nápis „Ťahať“, tieň pod tlačidlom, kurzor v tvare ruky</td></tr>
+<h3>Norman: kľúčové pojmy (P1, C1)</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Pojem</th><th>Význam</th><th>Príklad</th></tr></thead><tbody>
+<tr><td>Označovače (signifiers)</td><td>ukazujú, aké akcie sú možné a ako ich vykonať. Vnímaná affordance môže slúžiť ako označovač</td><td>nápis „Ťahať“, rúčka na dverách, tieň pod tlačidlom</td></tr>
+<tr><td>Umožnenia (affordances)</td><td>čo prostredie naznačuje o možnom aj nemožnom použití. Môžu byť viditeľné aj skryté</td><td>Normanove dvere: tlačiť alebo ťahať?</td></tr>
+<tr><td>Obmedzenia (constraints)</td><td>znemožnia nesprávnu akciu: fyzické, logické, kultúrne (C1 uvádza sociálne)</td><td>USB ide len jedným smerom, neaktívne „Odoslať“</td></tr>
+<tr><td>Prirodzené mapovanie</td><td>jasný vzťah medzi rozhraním a reálnym svetom cez metafory, priestorové rozloženie a logické súvislosti</td><td>ovládače šporáka rozmiestnené ako platne, vypínače</td></tr>
+<tr><td>Spätná väzba (feedback)</td><td>potvrdí aktiváciu ovládača a ukáže výsledok, v správnom čase a vhodným spôsobom</td><td>loader, „Uložené“, zvuk</td></tr>
+<tr><td>Štandardy</td><td>raz sa naučíš a potom používaš automaticky</td><td>Ctrl+C, ikona koša, poloha menu</td></tr>
 </tbody></table></div>
-<p>Affordance je <b>vzťah</b> medzi objektom a človekom (dá sa ťahať). Signifier je <b>znak</b>, ktorý to oznamuje (rúčka, nápis). Dvere s rúčkou, ktoré sa tlačia, majú zlý signifier.</p>
+<p><b>Dôvody zlej použiteľnosti podľa Normana (C1):</b> chýbajúce obmedzenia, nejasné umožnenia, chýbajúca alebo oneskorená spätná väzba, chýbajúce alebo neprirodzené mapovanie, nedodržané štandardy a konvencie. Na cvičení ste ich hľadali na userinyerface.com.</p>
+<h3>Normanových 7 princípov návrhu (P3)</h3>
+<ol>
+<li>Využívať vedomosti vo svete aj v hlave.</li>
+<li>Zjednodušiť štruktúru úloh.</li>
+<li>Zviditeľniť veci a preklenúť priepasti vykonávania a vyhodnocovania.</li>
+<li>Definovať správne mapovania.</li>
+<li>Využiť silu obmedzení.</li>
+<li>Navrhovať pre prípad chýb.</li>
+<li>Keď všetko zlyhá, štandardizovať.</li>
+</ol>
 <h3>7 fáz akcie a priepasti</h3>
-<p>Cieľ → plán → špecifikácia → vykonanie (strana vykonávania) → vnímanie → interpretácia → porovnanie s cieľom (strana vyhodnocovania).</p>
+<p>Norman opisuje, ako človek koná s prístrojom. Väčšina fáz prebieha automaticky. Strana vykonávania: <b>cieľ → plán → špecifikácia → vykonanie</b>. Strana vyhodnocovania: <b>vnímanie → interpretácia → porovnanie s cieľom</b>. Medzi cieľom a svetom vznikajú dve priepasti:</p>
 <ul>
-<li><b>Priepasť vykonávania (gulf of execution):</b> „Ako to urobím?“ Ide o rozdiel medzi tým, čo chce používateľ urobiť, a tým, čo mu systém umožní. Zmenšuje ju viditeľnosť, affordance, signifiers a dobré mapovanie.</li>
-<li><b>Priepasť vyhodnocovania (gulf of evaluation):</b> „Podarilo sa to?“ Ide o rozdiel medzi stavom systému a tým, ako ho používateľ pochopí. Zmenšuje ju spätná väzba, zobrazenie stavu a zrozumiteľné hlásenia.</li>
-<li><b>Súvis s modelmi:</b> mentálny model určuje, čo používateľ očakáva. Konceptuálny model UI určuje, ako sa systém sám vysvetľuje. Čím viac sa zhodujú, tým menšie sú obe priepasti.</li>
+<li><b>Priepasť vykonávania (gulf of execution)</b> leží medzi cieľom používateľa a spôsobom, ako ho dosiahnuť („Ako to urobím?“). Preklenie sa odstránením prekážok a zbytočného myslenia navyše a tým, že sa používateľ neprerušuje.</li>
+<li><b>Priepasť vyhodnocovania (gulf of evaluation)</b> leží medzi odpoveďou systému a očakávaniami používateľa („Podarilo sa to?“). Preklenie sa zobrazením stavu systému a dobrou konceptualizáciou rozhrania.</li>
+<li><b>Prostriedky na preklenutie (P3):</b> označovače, obmedzenia, mapovanie, spätná väzba, štandardy a metafory reálneho sveta.</li>
+<li><b>Súvis s modelmi:</b> mentálny model určuje, čo používateľ očakáva, a konceptuálny model UI určuje, ako sa systém sám vysvetľuje. Čím viac sa zhodujú, tým menšie sú obe priepasti.</li>
 </ul>
 <h3>Metafory reálneho sveta</h3>
-<p>Metafory prenášajú známe pojmy do UI: plocha, kôš, priečinok, nákupný košík, vypínač. Uľahčujú učenie, znižujú kognitívnu záťaž a pomáhajú budovať mentálny model. Metafora má byť používateľovi známa, konzistentná a nezavádzajúca a nesmie obmedzovať funkčnosť. Digitálny priečinok môže byť na dvoch miestach naraz, fyzický nie. Riziko je príliš doslovná metafora (skeuomorfizmus) alebo zlá metafora, napríklad vysúvanie disku pretiahnutím do koša na starom Macu.</p>
+<p>Metafory prenášajú známe pojmy do UI: plocha, kôš, priečinok, nákupný košík, vypínač. Podľa prednášky veľmi pomáhajú, ale dajú sa aj preháňať. Uľahčujú učenie, znižujú kognitívnu záťaž a pomáhajú vytvoriť mentálny model. Metafora má byť používateľovi známa, konzistentná a nezavádzajúca a nesmie obmedzovať funkčnosť. Digitálny priečinok môže byť na dvoch miestach naraz, fyzický nie. Príklad zlej metafory je vysúvanie disku pretiahnutím do koša na starom Macu.</p>
 
 <h3>Úlohy dňa</h3>
 <ul class="todo" data-day="1">
-<li><label><input type="checkbox" id="d1-t1"><span>Prečítané slajdy P1 a P2, doplnená história a typy rozhraní</span></label></li>
-<li><label><input type="checkbox" id="d1-t2"><span>Prečítané slajdy P3, P4 a C1 (procesor, Norman, priepasti)</span></label></li>
+<li><label><input type="checkbox" id="d1-t1"><span>Prešiel som slajdy P1 a P2 (Norman, štýly interakcie)</span></label></li>
+<li><label><input type="checkbox" id="d1-t2"><span>Prešiel som slajdy P3 a C1 (procesor, zákony, princípy, priepasti)</span></label></li>
 <li><label><input type="checkbox" id="d1-t3"><span>Viem nakresliť 7 fáz akcie a vyznačiť v nich obe priepasti</span></label></li>
-<li><label><input type="checkbox" id="d1-t4"><span>Ku každému Normanovmu princípu viem príklad z reálneho sveta aj z UI</span></label></li>
-<li><label><input type="checkbox" id="d1-t5"><span>Viem vysvetliť Fittsov a Hickov zákon na príklade</span></label></li>
+<li><label><input type="checkbox" id="d1-t4"><span>Viem 9 štýlov interakcie v poradí a 4 typy mapovania symbolov</span></label></li>
+<li><label><input type="checkbox" id="d1-t5"><span>Viem Normanových 7 princípov návrhu a 6 kľúčových pojmov s príkladmi</span></label></li>
 </ul>
 
 <div class="qhead"><h3>Otázky na precvičenie</h3><button type="button" data-toggle="q1">Rozbaliť všetky</button></div>
 <div id="q1">
-<details class="q"><summary>Aký je rozdiel medzi rozhraním a používateľským rozhraním? Uveď príklad ku každému.</summary><div><p>Rozhranie je akékoľvek miesto styku systémov (API, USB). Používateľské rozhranie je časť, cez ktorú komunikuje človek (GUI aplikácie, terminál).</p></div></details>
-<details class="q"><summary>Vymenuj aspoň 5 fáz vývoja používateľských rozhraní v správnom poradí.</summary><div><p>Dávkové spracovanie → CLI → textové menu → GUI/WIMP → web → mobil a dotyk → NUI (hlas, gestá, VR).</p></div></details>
-<details class="q"><summary>Ktoré tri procesory má model ľudského procesora a aké sú ich približné časy?</summary><div><p>Percepčný ~100 ms, kognitívny ~70 ms, motorický ~70 ms. Pracovná pamäť má 7 ± 2 položky.</p></div></details>
-<details class="q"><summary>Prečo sa na Macu klikne na menu rýchlejšie ako na menu vo vnútri okna? Ktorý zákon to vysvetľuje?</summary><div><p>Fittsov zákon. Menu je pri hornom okraji obrazovky a kurzor sa tam zastaví sám, takže cieľ má efektívne nekonečnú výšku.</p></div></details>
-<details class="q"><summary>Menu má 40 položiek a používatelia sú pomalí. Ktorý zákon to opisuje a čo navrhneš?</summary><div><p>Hickov-Hymanov zákon: viac možností znamená dlhšie rozhodovanie. Navrhni zoskupiť položky do kategórií, skrátiť menu a zvýrazniť najčastejšie položky.</p></div></details>
-<details class="q"><summary>Vymenuj Normanove princípy a ku každému daj príklad z UI.</summary><div><p>Viditeľnosť (viditeľné menu), spätná väzba (loader), obmedzenia (neaktívne tlačidlo), mapovanie (posuvník doprava = hlasnejšie), konzistencia (rovnaké ikony všade), affordance (tlačidlo sa dá stlačiť), signifiers (tieň, kurzor v tvare ruky).</p></div></details>
-<details class="q"><summary>Aký je rozdiel medzi affordance a signifierom?</summary><div><p>Affordance je možnosť akcie, teda vzťah medzi objektom a človekom. Signifier je znak, ktorý túto možnosť oznamuje (rúčka, nápis, ikona).</p></div></details>
-<details class="q"><summary>Vymenuj 7 fáz akcie a označ, kde sú priepasti.</summary><div><p>Cieľ, plán, špecifikácia, vykonanie: tu je priepasť vykonávania. Vnímanie, interpretácia, porovnanie: tu je priepasť vyhodnocovania.</p></div></details>
-<details class="q"><summary>Používateľ odošle formulár a nič sa nestane. Ktorá priepasť je veľká a ako ju zmenšíš?</summary><div><p>Priepasť vyhodnocovania. Treba pridať spätnú väzbu: loader, hlásenie o úspechu alebo chybe, zmenu stavu tlačidla.</p></div></details>
-<details class="q"><summary>Používateľ nevie, ako exportovať dáta, lebo funkcia je skrytá v kontextovom menu. Ktorá priepasť a ktorý Normanov princíp je porušený?</summary><div><p>Priepasť vykonávania. Porušená je viditeľnosť a chýbajú signifiers.</p></div></details>
-<details class="q"><summary>Ako súvisí mentálny a konceptuálny model s priepasťami?</summary><div><p>Ak konceptuálny model UI zodpovedá mentálnemu modelu používateľa, používateľ vie, čo má urobiť, aj pochopí výsledok. Obe priepasti sú potom malé.</p></div></details>
-<details class="q"><summary>Uveď 3 metafory reálneho sveta a jedno riziko metafor.</summary><div><p>Kôš, priečinok, nákupný košík. Riziko: metafora zavádza alebo obmedzuje, napríklad vysúvanie disku do koša alebo priečinok, ktorý nemôže byť na dvoch miestach.</p></div></details>
+<details class="q"><summary>Aký je rozdiel medzi rozhraním, používateľským rozhraním a GUI?</summary><div><p>Rozhranie je akékoľvek miesto styku systémov (API, USB). UI je časť, cez ktorú komunikuje človek. GUI je jeden typ UI, grafický. UI môže byť aj textové, hlasové alebo fyzické.</p></div></details>
+<details class="q"><summary>Vymenuj štýly interakcie v historickom poradí.</summary><div><p>Dávkové systémy, riadkové (otázka–odpoveď, jazyk príkazov), celoobrazovkové (funkčné klávesy), formuláre, menu, GUI (WIMP, priama manipulácia), objektovo-orientované (ikony), nové alternatívy (dotyk, VR/MR, hlas, prirodzený jazyk), éra AI.</p></div></details>
+<details class="q"><summary>Aké sú výhody a nevýhody menu ako štýlu interakcie?</summary><div><p>Výhoda: používateľ si nemusí pamätať príkazy. Nevýhoda: hierarchia môže byť mätúca.</p></div></details>
+<details class="q"><summary>Aké typy mapovania symbolov poznáš? Ku každému príklad.</summary><div><p>Podobnosť (papier = súbor), analógia (nožnice = vystrihnúť), metafora (kôš = odpadky), ľubovoľné (krížik = odstrániť).</p></div></details>
+<details class="q"><summary>Vymenuj a vysvetli princípy modelu ľudského procesora P1–P4.</summary><div><p>P1: vnímanie je rýchlejšie pri intenzívnejšom podnete. P2 (špecifickosť kódovania): špecifickejšie kódovanie sa lepšie uloží a rýchlejšie vyhľadá. P3 (diskriminačný): vybavenie je náročnejšie, keď je viac kandidátov oproti vyhľadávacím stopám. P4: kognitívny procesor sa zrýchľuje úsilím a praxou, rozpoznáva paralelne a vykonáva sériovo.</p></div></details>
+<details class="q"><summary>Čo hovorí Fittsov zákon a aký praktický záver z neho vyplýva?</summary><div><p>Čas presunu k cieľu rastie so vzdialenosťou a klesá s veľkosťou cieľa. Cieľ nemôže byť zároveň veľký aj blízko, preto dôležité prvky robíme väčšie a bližšie a využívame okraje a rohy obrazovky.</p></div></details>
+<details class="q"><summary>Menu má 40 položiek a ľudia sa v ňom dlho rozhodujú. Ktorý zákon to opisuje a čo navrhneš?</summary><div><p>Hickov zákon: čas rozhodovania rastie s počtom možností a s neistotou. Navrhni zoskupiť položky, skrátiť menu a zvýrazniť najčastejšiu voľbu.</p></div></details>
+<details class="q"><summary>Vymenuj 6 kľúčových pojmov podľa Normana z prvej prednášky a ku každému daj príklad.</summary><div><p>Označovače (nápis „Ťahať“), umožnenia (stolička umožňuje sedieť), obmedzenia (USB ide len jedným smerom), prirodzené mapovanie (šporák), spätná väzba (loader), štandardy (Ctrl+C).</p></div></details>
+<details class="q"><summary>Aké typy obmedzení poznáme?</summary><div><p>Fyzické, logické a kultúrne (na cvičení aj sociálne).</p></div></details>
+<details class="q"><summary>Vymenuj Normanových 7 princípov návrhu.</summary><div><p>Vedomosti vo svete aj v hlave, zjednodušiť štruktúru úloh, zviditeľniť veci a preklenúť priepasti, správne mapovania, využiť obmedzenia, navrhovať pre chyby, keď všetko zlyhá, štandardizovať.</p></div></details>
+<details class="q"><summary>Vymenuj 7 fáz akcie a povedz, kde je ktorá priepasť.</summary><div><p>Cieľ, plán, špecifikácia, vykonanie: tu je priepasť vykonávania. Vnímanie, interpretácia, porovnanie: tu je priepasť vyhodnocovania.</p></div></details>
+<details class="q"><summary>Používateľ odošle formulár a nič sa nestane. Ktorá priepasť je veľká a čím ju preklenieš?</summary><div><p>Priepasť vyhodnocovania. Preklenieš ju zobrazením stavu systému a spätnou väzbou: loaderom, hlásením o úspechu alebo chybe.</p></div></details>
+<details class="q"><summary>Čím sa preklenujú priepasti podľa prednášky?</summary><div><p>Označovačmi, obmedzeniami, mapovaním, spätnou väzbou, štandardmi a metaforami reálneho sveta.</p></div></details>
+<details class="q"><summary>Uveď 3 metafory reálneho sveta a jedno riziko metafor.</summary><div><p>Kôš, priečinok, nákupný košík. Riziko: metafora sa preženie alebo zavádza, napríklad vysúvanie disku do koša.</p></div></details>
 </div>
 
 <h3>Samotest na večer</h3>
@@ -233,326 +248,428 @@ details.q div p{margin:0 0 6px}
 <!-- ======================= DEŇ 2 ======================= -->
 <section class="band dayhead" id="den-2"><div class="wrap">
 <h2>Deň 2: UCD, výskum, modely a scenáre</h2>
-<div class="meta"><span><b>Okruhy</b> 3, 4, 5</span><span><b>Zdroje</b> P3, P5, C2, C3, C4</span><span><b>Čas</b> 3,5–4 h</span></div>
+<div class="meta"><span><b>Okruhy</b> 3, 4, 5</span><span><b>Slajdy</b> <a href="https://kurzy.kpi.fei.tuke.sk/ux/slides-2026/03.html">P3</a>, <a href="https://kurzy.kpi.fei.tuke.sk/ux/slides-2026/05.html">P5</a>, <a href="https://kurzy.kpi.fei.tuke.sk/ux/labs/02.html">C2</a>, <a href="https://kurzy.kpi.fei.tuke.sk/ux/labs/03.html">C3</a>, <a href="https://kurzy.kpi.fei.tuke.sk/ux/labs/04.html">C4</a>, <a href="https://kurzy.kpi.fei.tuke.sk/ux/online-resources/domenova-analyza.html">doménová analýza</a></span><span><b>Čas</b> 3,5–4 h</span></div>
 </div></section>
 <section class="band okruh"><div class="wrap">
 <span class="tag">Okruh 3</span>
 <h3>Dizajn centrovaný na používateľa (UCD)</h3>
-<p>UCD je prístup, v ktorom sú používatelia, ich potreby, ciele a obmedzenia v centre <b>každej</b> fázy návrhu. Je <b>iteratívny</b>: navrhuje, testuje s používateľmi a opakuje, kým návrh nespĺňa požiadavky. Špecifiká: aktívne zapojenie používateľov, návrh založený na pochopení používateľov, úloh a prostredia, hodnotenie riadené používateľmi a multidisciplinárny tím.</p>
-<p>Fázy životného cyklu (ISO 9241-210, <mark>over</mark> poradie v P3):</p>
+<p>Pri UCD sú používatelia, ich potreby, ciele a obmedzenia v centre <b>každej</b> fázy návrhu. Proces je <b>iteratívny</b>: návrh sa opakovane overuje s používateľmi a upravuje. Rozhodnutia majú vychádzať z faktov a výskumu, nie z pocitov či názorov (C1). Fázy životného cyklu:</p>
 <ol>
-<li>Pochopenie a špecifikácia <b>kontextu použitia</b> (kto, aké úlohy, aké prostredie).</li>
-<li>Špecifikácia <b>požiadaviek</b> používateľov.</li>
-<li><b>Návrh</b> riešení (koncept, wireframy, prototypy).</li>
-<li><b>Hodnotenie</b> návrhu s používateľmi.</li>
-<li><b>Iterácia</b>, kým návrh nevyhovuje.</li>
+<li><b>Výskum a analýza:</b> kontext použitia, používatelia, doména a úlohy.</li>
+<li><b>Požiadavky:</b> čo musí riešenie umožniť (user stories).</li>
+<li><b>Návrh:</b> konceptuálny model, scenáre, prototypy.</li>
+<li><b>Hodnotenie</b> s používateľmi.</li>
+<li><b>Iterácia</b>, kým návrh nevyhovuje. Hodnotí sa počas celého cyklu.</li>
 </ol>
-<p><b>Dizajnové myslenie (design thinking)</b> je postup riešenia problémov z pohľadu človeka v 5 fázach: <b>empatia</b> (pochopiť používateľa) → <b>definícia</b> problému → <b>nápady</b> (ideate) → <b>prototyp</b> → <b>test</b>. Je nelineárne a fázy sa opakujú.</p>
-<h3>Výskum UX</h3>
-<p>Výskum UX je systematické zbieranie a analýza informácií o používateľoch, ich potrebách, správaní a problémoch, ktoré riešia. Výhody: lepšie pochopenie používateľov, skoré odhalenie problémov, nižšie náklady na neskoršie opravy, nižšie riziko neúspechu produktu a vyššia spokojnosť.</p>
-<div class="scroll"><table class="stack"><thead><tr><th>Metóda</th><th>Typ</th><th>Na čo</th></tr></thead><tbody>
-<tr><td>Rozhovor (interview)</td><td>kvalitatívna</td><td>motivácie, prečo ľudia robia veci tak, ako ich robia</td></tr>
-<tr><td>Pozorovanie, kontextové skúmanie</td><td>kvalitatívna</td><td>reálne správanie v prirodzenom prostredí</td></tr>
-<tr><td>Fokusová skupina</td><td>kvalitatívna</td><td>názory a diskusia skupiny</td></tr>
-<tr><td>Dotazník</td><td>kvantitatívna</td><td>veľa ľudí, demografia, preferencie</td></tr>
-<tr><td>Analýza logov a analytiky</td><td>kvantitatívna, behaviorálna</td><td>čo ľudia reálne robia</td></tr>
-<tr><td>Testovanie prototypov</td><td>kvalitatívna</td><td>spätná väzba k návrhu</td></tr>
-<tr><td>Analýza konkurencie</td><td>analytická</td><td>silné a slabé stránky existujúcich riešení</td></tr>
-</tbody></table></div>
-<h3>Doména, persony, analýzy</h3>
+<p>V predmete to zodpovedá postupu cvičení: výskum (C2) → konceptuálny model (C3) → príbehy a scenáre (C4) → papierový prototyp (C5) → digitálny prototyp (C6, C7) → testovanie (C8) → React (C9).</p>
+<p><b>Dizajnové myslenie (P5, NN/g)</b> je na slajdoch len na diagramoch, preto si ich zapamätaj takto:</p>
 <ul>
-<li><b>Doména</b> je oblasť reálneho sveta, pre ktorú sa systém robí (bankovníctvo, zdravotníctvo).</li>
-<li><b>Doménový používateľ</b> pracuje v doméne a systém používa, napríklad zdravotná sestra. <b>Doménový expert</b> má hlboké znalosti domény a vie, ako procesy fungujú a prečo, napríklad primár alebo metodik. Expert nemusí byť používateľ.</li>
-<li><b>Doménová analýza</b> zisťuje pojmy, objekty, procesy, pravidlá a legislatívu domény a učí sa „jazyk používateľa“. Je to mapa celého terénu.</li>
-<li><b>Analýza úloh (task analysis)</b> rozkladá konkrétne úlohy používateľa na kroky. Je to konkrétna cesta cez mapu.</li>
-<li><b>Mapovanie domény</b> vizuálne zobrazuje pojmy, vzťahy a procesy domény, zjednocuje tím a odhaľuje medzery.</li>
-<li><b>Persona</b> je fiktívna, ale <b>dátami podložená</b> reprezentácia skupiny používateľov: meno, fotka, ciele, motivácie, frustrácie, správanie, kontext a znalosti. Pomáha rozhodovať z pohľadu používateľa, nie dizajnéra. <b>Výskum používateľov a person</b>: z rozhovorov, dotazníkov a pozorovaní sa hľadajú vzory a podľa nich sa syntetizujú persony.</li>
-<li><b>Analýza konkurenčných riešení</b> porovnáva existujúce produkty (funkcie, použiteľnosť, silné a slabé stránky) a hľadá príležitosti a chyby, ktorým sa treba vyhnúť.</li>
+<li><b>Double diamond:</b> objavovanie (discover) → definovanie (define) → vývoj riešení (develop) → dodanie (deliver). Každý diamant sa najprv rozširuje (veľa možností) a potom zužuje (výber).</li>
+<li><b>Činnosti podľa NN/g:</b> pochopiť (empatia, definícia problému) → preskúmať (nápady, prototyp) → zhmotniť (test, implementácia). Ide o cykly, nie o lineárny postup.</li>
+<li><b>Generovanie nápadov (ideation):</b> vytvoriť veľa nápadov, byť kreatívny bez obmedzení a všetko spochybňovať.</li>
+</ul>
+<h3>Výskum UX</h3>
+<p>Výskum UX je systematické zisťovanie, kto sú používatelia, čo potrebujú a v akej doméne pracujú. Výhody: lepšie pochopenie používateľov, skoré odhalenie problémov, nižšie náklady na neskoršie zmeny, nižšie riziko neúspechu a vyššia spokojnosť. Tri úvodné otázky z C2:</p>
+<ol>
+<li><b>ČO</b> má riešenie umožniť?</li>
+<li><b>KTO</b> ho bude používať?</li>
+<li><b>KDE</b> sa bude používať, teda do akej domény patrí?</li>
+</ol>
+<p><b>Zdroje a metódy výskumu:</b> školiteľ a doménoví experti, potenciálni používatelia, rozhovory, pozorovania, dotazníky a prieskumy, štatistiky, odborné publikácie, dokumentácia, existujúce riešenia. Každé tvrdenie musí mať zdroj a predpoklady treba označiť. Generatívna AI nenahrádza používateľa, experta ani výskumné dáta.</p>
+<h3>Doména a doménová analýza</h3>
+<ul>
+<li><b>Doména</b> je oblasť reálneho sveta, v ktorej sa produkt bude používať. Nie je to rozhranie ani softvér. Pri rozhraní pre vysokoškolských učiteľov je doménou vysokoškolské vzdelávanie.</li>
+<li><b>Doménový expert</b> je odborník v cieľovej oblasti a spolu s používateľom je najdôležitejším zdrojom doménových znalostí. <b>Doménový používateľ</b> v doméne pracuje a systém bude používať, ale nemusí mať odborný prehľad. <b>Zákazník</b> nemusí byť ani jedno z nich: majiteľ firmy nemusí vedieť, ako jeho zamestnanci pracujú.</li>
+<li><b>Doménová analýza</b> sa snaží pochopiť doménu, budúcich používateľov, pojmy, procesy a najmä úlohy. Ide hlbšie ako požiadavky, ktoré sú len hrubou predstavou. Pri neznámej doméne môže trvať dlhšie ako samotný vývoj.</li>
+<li><b>Analýza pracovnej domény (WDA)</b> skúma úlohy, pojmy, objekty, vzťahy a operácie a analyzuje existujúce systémy, dokumentáciu a webové zdroje.</li>
+<li><b>Hodnota domény</b> má tri zložky: <b>účel domény</b>, <b>hodnoty domény</b> (podľa čoho sa meria, či sa účel plní) a <b>funkcie domény</b> (čo produkt dokáže).</li>
+<li><b>Doménovo špecifická terminológia:</b> rozhranie má hovoriť jazykom používateľa.</li>
+</ul>
+<h3>Analýza úloh (P5)</h3>
+<p>Analýza úloh skúma, ako ľudia pracujú: čo robia, čo pri tom používajú a čo potrebujú vedieť. Zdroje sú pozorovanie, rozhovory, existujúca dokumentácia a existujúce produkty. Postup:</p>
+<ol><li>Určiť účel a rozsah.</li><li>Zozbierať dáta.</li><li>Zostaviť zoznamy činností.</li><li>Usporiadať a opísať, ako sa úlohy vykonávajú.</li><li>Overiť opis.</li></ol>
+<p><b>Hierarchická analýza úloh</b> rozkladá cieľ na podciele. Príklad z prednášky je upratanie domu: vybrať vysávač, vybrať nadstavec, povysávať izby, vyprázdniť vrecko, odložiť vysávač. Rozdiel oproti doménovej analýze: doménová analýza je mapa celého terénu, analýza úloh je konkrétna cesta cez ňu.</p>
+<h3>Persony, analýza riešení a mapa domény</h3>
+<ul>
+<li><b>Persona</b> je fiktívny, ale realistický opis typického alebo cieľového používateľa, podložený výskumom. Príklad z prednášky je Betka, manažérka skladu. Pre primárnu skupinu treba zistiť: hlavný cieľ, relevantné skúsenosti a znalosti, potreby, obmedzenia a problémy a zdroje informácií (C2). Z toho vznikne stručný profil prototypického používateľa.</li>
+<li><b>Analýza existujúcich (konkurenčných) riešení</b> podľa C2: (1) názov a odkaz, (2) riešenie reálne vyskúšať, (3) zachytiť relevantné obrazovky, (4) silné a slabé stránky, (5) zaužívané vzory a rozdiely, (6) dôsledky pre vlastný návrh. Nemá to byť galéria snímok. Bez nej hrozí, že vymýšľaš, čo už existuje.</li>
+<li><b>Mapa domény</b> zachytáva pojmy, akcie a vzťahy z pohľadu používateľa. Nie je to mapa webu, scenár ani dátový model. Na cvičení sa kreslila vo FigJam (sticky note, shape, connector).</li>
+<li><b>Prieskum trhu</b> overuje, či má produkt zmysel z obchodného hľadiska: cieľové skupiny, potreby trhu, trendy.</li>
 </ul>
 
 <span class="tag" style="margin-top:34px">Okruh 4</span>
-<h3>Konceptualizácia a OAA</h3>
-<p><b>Konceptualizácia</b> je fáza, v ktorej sa určuje, čo systém je a obsahuje, aké objekty a akcie ponúka a ako spolu súvisia. Vizuál sa ešte nerieši. Výsledkom je konceptuálny model UI.</p>
-<p><b>Analýza objektov a akcií (OAA):</b> zo scenárov a user stories sa vyberajú <b>podstatné mená</b> (objekty) a <b>slovesá</b> (akcie) a k objektom ich <b>atribúty</b> a <b>vzťahy</b>. Príklad pre e-shop: objekty produkt, košík, objednávka; akcie pridať do košíka, objednať, zaplatiť. Z OAA vzniká štruktúra menu, obrazoviek a navigácie.</p>
-<p><b>Konceptuálny model UI</b> je vysokoúrovňový opis systému z pohľadu používateľa: hlavné metafory a analógie, pojmy, ktoré systém ukazuje (objekty, atribúty, operácie), vzťahy medzi nimi a mapovanie na úlohy v doméne. Diagramy: diagram objektov a tried (OAA), ER-podobné diagramy vzťahov, stavové diagramy, diagramy toku a aktivít, use case diagramy, mapa stránok (sitemap). <mark>over</mark> v C3, ktoré ste reálne kreslili.</p>
-<h3>Štyri modely: naučiť sa naspamäť</h3>
-<div class="scroll"><table class="stack"><thead><tr><th>Model</th><th>Čí je</th><th>Čo opisuje</th></tr></thead><tbody>
-<tr><td>Mentálny model</td><td>používateľa</td><td>ako si myslí, že systém funguje. Vzniká zo skúseností a je neúplný.</td></tr>
-<tr><td>Konceptuálny model UI</td><td>dizajnéra</td><td>ako sa systém prezentuje používateľovi: objekty, akcie, vzťahy</td></tr>
-<tr><td>Konceptuálny model systému</td><td>programátora</td><td>ako systém reálne funguje vnútri (dáta, architektúra)</td></tr>
-<tr><td>Model interakcie</td><td>dialógu človek–systém</td><td>ako prebieha komunikácia, napríklad 7 fáz akcie</td></tr>
+<h3>Konceptualizácia a analýza objektov a akcií (OAA)</h3>
+<p><b>Konceptualizácia</b> je fáza, v ktorej sa určuje, z čoho sa systém skladá z pohľadu používateľa, teda aké objekty a akcie ponúka a ako spolu súvisia. Vizuál sa ešte nerieši. Konceptuálny model je výsledok doménovej analýzy.</p>
+<p><b>OAA</b> v P3 je tabuľka pre kalendár: objekty <b>kalendár, udalosť, úloha, osoba</b>. Ku každému sa zapisujú <b>vlastnosti</b>, <b>operácie</b> a <b>vzťahy</b> k ostatným objektom. Objekty sú podstatné mená zo scenárov, operácie sú slovesá. Príklad: udalosť má názov, čas a miesto, dá sa vytvoriť, presunúť a zrušiť a patrí do kalendára a má účastníkov (osoby).</p>
+<p><b>Konceptuálny model UI obsahuje</b> (úplný zoznam z online zdroja predmetu):</p>
+<ol>
+<li>úlohy, ktoré môže používateľ vykonať,</li>
+<li>objekty, s ktorými bude pracovať,</li>
+<li>vzťahy medzi objektmi,</li>
+<li>atribúty objektov,</li>
+<li>akcie nad objektmi,</li>
+<li>akcie, ktoré sa dajú vykonať nad viacerými objektmi,</li>
+<li>pojmy, ktorými sa na to všetko odkazuje.</li>
+</ol>
+<p>Podľa P3 obsahuje hlavné metafory, pojmy s vlastnosťami a operáciami, vzťahy medzi pojmami a mapovanie na doménu úloh. Má byť jednoduchý, zameraný na úlohy a <b>bez implementačných detailov</b>.</p>
+<p><b>Diagramy na modelovanie:</b> na cvičení C3 sa model kreslil ako diagram pojmov (objektov) s vlastnosťami, prepojený vzťahmi a doplnený akciami, vo FigJam (shape, text, connector). Patrí sem aj tabuľka OAA a mapa domény. Kontrola modelu (C3): obsahuje pojmy pre hlavnú úlohu, má konzistentné pomenovania, zachytáva vzťahy a akcie, nemá technické ani nepodložené detaily a nadväzuje na výskum.</p>
+<h3>Štyri modely: nauč sa ich naspamäť</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Model</th><th>Pohľad</th><th>Čo opisuje</th></tr></thead><tbody>
+<tr><td>Mentálny model používateľa</td><td>používateľ</td><td>predstava používateľa o tom, ako systém funguje. Vzniká zo skúseností a býva neúplný</td></tr>
+<tr><td>Konceptuálny model UI</td><td>používateľ (navrhuje dizajnér)</td><td>ciele, objekty, ktoré používateľ vidí, a akcie nad nimi, bez technických detailov</td></tr>
+<tr><td>Konceptuálny model systému</td><td>programátor</td><td>systém z technického pohľadu: entity, moduly, dáta</td></tr>
+<tr><td>Model interakcie</td><td>priebeh dialógu</td><td>ako prebieha komunikácia človek–systém krok za krokom (7 fáz akcie)</td></tr>
 </tbody></table></div>
-<p>Cieľom dizajnu je, aby sa konceptuálny model UI čo najviac zhodoval s mentálnym modelom. Konceptuálny model systému sa používateľovi zobrazovať nemusí.</p>
+<p>Cieľom je, aby sa konceptuálny model UI zhodoval s mentálnym modelom. Konceptuálny model systému sa líši pohľadom (technické riešenie oproti používateľovi) aj rozsahom.</p>
 
 <span class="tag" style="margin-top:34px">Okruh 5</span>
-<h3>User story, scenár a mapovanie scenára</h3>
+<h3>Používateľský príbeh a scenáre</h3>
 <ul>
-<li><b>User story</b>: „Ako &lt;persona/rola&gt; chcem &lt;cieľ&gt;, aby som &lt;prínos&gt;.“ Je to krátka požiadavka z pohľadu používateľa, ktorá podporuje komunikáciu v tíme.</li>
-<li><b>Scenár použitia</b> je detailný, realistický príbeh <b>konkrétnej persony</b>, ktorá v konkrétnom kontexte (fyzickom, sociálnom, organizačnom) plní úlohu. Odpovedá na otázky kto, čo, kedy, kde, prečo a ako. Obsahuje primárnu personu, cieľ, motiváciu, postupnosť krokov a miesta, kde môže interakcia zlyhať.</li>
-<li><b>Úloha persony:</b> dáva scenáru ciele, motivácie a obmedzenia. Vďaka nej scenár nie je „o dizajnérovi“ a je realistický. Každý príbeh a scenár sa viaže na konkrétnu personu.</li>
-<li><b>Mapovanie scenára (scenario mapping)</b>: kroky úlohy sa vodorovne rozložia zľava doprava. Hore je meno persony a cieľ. Pod každým krokom sú komentáre, otázky, predpoklady a nápady. Opisuje sa, <b>čo</b> sa stane, nie <b>ako</b>. Odhaľuje chýbajúce kroky a problémy a podporuje tímovú diskusiu.</li>
+<li><b>Používateľský príbeh (user story)</b> má formát „Ako [používateľ] chcem [cieľ], aby [dôvod alebo hodnota]“. Musí vychádzať z výskumu a má jednoznačný identifikátor (napr. PP01), ktorý sa ďalej používa v scenároch, prototype aj testovaní. Príklad: „Ako tvorca titulkov chcem nahrať titulky, aby boli zverejnené na portáli.“</li>
+<li><b>Scenár použitia</b> je neformálny opis konkrétnej interakcie, ktorý ukazuje motiváciu a obmedzenia (P5). Píše sa pre konkrétnu personu v konkrétnom kontexte.</li>
+<li><b>Hlavný scenár</b> obsahuje: východiskový stav a predpoklady, kroky používateľa, očakávaný výsledok každého kroku a úspešný koncový stav. Nemá predpisovať konkrétne komponenty, kým ešte neexistujú.</li>
+<li><b>Problémový scenár</b> rieši neštandardnú situáciu: chybný alebo neúplný vstup, nedostupné dáta alebo službu, prázdny stav, nedostatočné oprávnenie, prerušenie alebo návrat k rozpracovanej úlohe.</li>
+<li><b>Úloha persony:</b> dáva príbehu a scenáru ciele, motiváciu a obmedzenia, takže nie sú „o dizajnérovi“ a sú realistické.</li>
+<li><b>Mapovanie scenára</b> je metóda budovania scenára. Každý krok je na samostatnom lístku (sticky note), kroky idú zľava doprava a sú prepojené. Pod každý krok sa píše očakávaný výsledok, otázky a možné problémy. Hlavný a problémový scenár majú rôzne farby. Hore je persona a jej cieľ. Odhalí chýbajúce kroky, predpoklady a problémové stavy.</li>
+<li>Príbehy a scenáre môžu byť súčasťou <b>mapy zážitkov</b> a sú podkladom pre papierový prototyp.</li>
 </ul>
 
 <h3>Úlohy dňa</h3>
 <ul class="todo" data-day="2">
-<li><label><input type="checkbox" id="d2-t1"><span>Prečítané slajdy P3, P5, C2 (UCD, výskum, persony)</span></label></li>
-<li><label><input type="checkbox" id="d2-t2"><span>Prečítané slajdy C3, C4 (OAA, scenáre)</span></label></li>
-<li><label><input type="checkbox" id="d2-t3"><span>Spravil som OAA na vlastnom projekte (5 objektov, akcie, vzťahy)</span></label></li>
-<li><label><input type="checkbox" id="d2-t4"><span>Napísal som user story aj scenár pre personu z môjho projektu</span></label></li>
-<li><label><input type="checkbox" id="d2-t5"><span>Viem vyplniť tabuľku štyroch modelov bez pozerania</span></label></li>
+<li><label><input type="checkbox" id="d2-t1"><span>Prešiel som slajdy P5 a C2 (dizajnové myslenie, analýza úloh, doména, persony)</span></label></li>
+<li><label><input type="checkbox" id="d2-t2"><span>Prešiel som slajdy C3, C4 a online zdroj k doménovej analýze</span></label></li>
+<li><label><input type="checkbox" id="d2-t3"><span>Na vlastnom projekte som spravil OAA tabuľku (objekty, vlastnosti, operácie, vzťahy)</span></label></li>
+<li><label><input type="checkbox" id="d2-t4"><span>Viem naspamäť 7 bodov obsahu konceptuálneho modelu UI</span></label></li>
+<li><label><input type="checkbox" id="d2-t5"><span>Viem bez pozerania vyplniť tabuľku štyroch modelov</span></label></li>
 </ul>
 
 <div class="qhead"><h3>Otázky na precvičenie</h3><button type="button" data-toggle="q2">Rozbaliť všetky</button></div>
 <div id="q2">
-<details class="q"><summary>Čím je UCD špecifický a aké sú fázy jeho životného cyklu?</summary><div><p>Používateľ je v centre každej fázy, proces je iteratívny a používatelia sú aktívne zapojení. Fázy: kontext použitia → požiadavky → návrh → hodnotenie → iterácia.</p></div></details>
-<details class="q"><summary>Vymenuj fázy dizajnového myslenia.</summary><div><p>Empatia, definícia, nápady, prototyp, test.</p></div></details>
-<details class="q"><summary>Čo je výskum UX a aké má výhody?</summary><div><p>Je to systematické skúmanie používateľov, ich potrieb a správania. Výhody: lepšie pochopenie používateľov, skoré odhalenie problémov, nižšie náklady na opravy, nižšie riziko neúspechu, vyššia spokojnosť.</p></div></details>
-<details class="q"><summary>Rozdeľ metódy výskumu na kvalitatívne a kvantitatívne (aspoň 3 + 2).</summary><div><p>Kvalitatívne: rozhovor, pozorovanie, fokusová skupina, testovanie prototypov. Kvantitatívne: dotazník, analýza logov a analytiky, A/B test.</p></div></details>
-<details class="q"><summary>Aký je rozdiel medzi doménovým používateľom a doménovým expertom? Daj príklad.</summary><div><p>Používateľ systém v doméne používa (pokladník v banke). Expert hlboko pozná doménu a jej pravidlá (bankový analytik, metodik). Expert nemusí byť používateľ.</p></div></details>
-<details class="q"><summary>Aký je rozdiel medzi doménovou analýzou a analýzou úloh?</summary><div><p>Doménová analýza mapuje celú oblasť: pojmy, procesy, pravidlá a jazyk. Analýza úloh rozkladá konkrétne úlohy používateľa na kroky.</p></div></details>
-<details class="q"><summary>Čo je persona, z čoho vzniká a čo obsahuje?</summary><div><p>Je to fiktívna, dátami podložená reprezentácia skupiny používateľov, ktorá vzniká z výskumu (rozhovory, dotazníky, pozorovania). Obsahuje ciele, motivácie, frustrácie, správanie, kontext a znalosti.</p></div></details>
-<details class="q"><summary>Čo je OAA a ako by si ju použil pri knižničnom systéme?</summary><div><p>Zo scenárov vyberieš podstatné mená a slovesá. Objekty: kniha, čitateľ, výpožička, rezervácia. Akcie: vyhľadať, požičať, rezervovať, predĺžiť, vrátiť. K tomu atribúty (názov, autor, stav) a vzťahy (čitateľ má výpožičky).</p></div></details>
-<details class="q"><summary>Vysvetli rozdiel medzi mentálnym modelom, konceptuálnym modelom UI, konceptuálnym modelom systému a modelom interakcie.</summary><div><p>Mentálny: predstava používateľa. Konceptuálny model UI: ako sa systém prezentuje (dizajnér). Konceptuálny model systému: ako funguje vnútri (programátor). Model interakcie: ako prebieha dialóg (7 fáz akcie).</p></div></details>
-<details class="q"><summary>Ktoré diagramy sa hodia na modelovanie konceptuálneho modelu UI?</summary><div><p>Diagram objektov a tried z OAA, diagram vzťahov, stavový diagram, diagram toku a aktivít, use case diagram, sitemap.</p></div></details>
-<details class="q"><summary>Aký je rozdiel medzi user story a scenárom použitia?</summary><div><p>User story je krátka požiadavka („Ako … chcem … aby …“). Scenár je detailný príbeh konkrétnej persony v kontexte s krokmi, motiváciou a miestami zlyhania.</p></div></details>
-<details class="q"><summary>Ako vyzerá mapa scenára a načo slúži?</summary><div><p>Hore je persona a cieľ, kroky idú zľava doprava a pod nimi sú komentáre, otázky, predpoklady a nápady. Slúži na odhalenie chýbajúcich krokov a problémov a na tímovú diskusiu.</p></div></details>
+<details class="q"><summary>Čím je UCD špecifický a aké má fázy?</summary><div><p>Používateľ je v centre každej fázy, proces je iteratívny a rozhodnutia vychádzajú z výskumu. Fázy: výskum a analýza → požiadavky → návrh → hodnotenie → iterácia.</p></div></details>
+<details class="q"><summary>Opíš double diamond a čo znamená, že sa diamant rozširuje a zužuje.</summary><div><p>Discover → define (problém) → develop → deliver (riešenie). V rozširovacej časti sa hľadá veľa možností, v zužovacej sa vyberá.</p></div></details>
+<details class="q"><summary>Aké sú tri úvodné otázky výskumu UX?</summary><div><p>ČO má riešenie umožniť, KTO ho bude používať, KDE, teda v akej doméne.</p></div></details>
+<details class="q"><summary>Čo je doména? Prečo to nie je softvér?</summary><div><p>Je to oblasť reálneho sveta, v ktorej sa produkt používa. Pri systéme pre vysokoškolských učiteľov je doménou vysokoškolské vzdelávanie, nie samotná aplikácia.</p></div></details>
+<details class="q"><summary>Aký je rozdiel medzi doménovým expertom, doménovým používateľom a zákazníkom?</summary><div><p>Expert hlboko pozná doménu. Používateľ v nej pracuje a systém používa. Zákazník platí a nemusí byť ani jedno z toho, napríklad majiteľ firmy, ktorý nevie, ako zamestnanci pracujú.</p></div></details>
+<details class="q"><summary>Čím sa líši doménová analýza od zbierania požiadaviek?</summary><div><p>Požiadavky sú hrubá predstava o tom, čo má softvér robiť. Doménová analýza skúma detaily úloh, procesov a dát, aby sa dalo s expertom hovoriť na odbornej úrovni a navrhnúť kvalitné rozhranie.</p></div></details>
+<details class="q"><summary>Z akých troch zložiek sa skladá hodnota domény?</summary><div><p>Účel domény, hodnoty domény (podľa čoho sa meria naplnenie účelu) a funkcie domény (čo produkt dokáže).</p></div></details>
+<details class="q"><summary>Aké sú kroky analýzy úloh a čo je hierarchická analýza úloh?</summary><div><p>Účel a rozsah → zber dát → zoznamy činností → usporiadanie a opis → overenie. Hierarchická analýza rozkladá cieľ na podciele (upratanie domu: vysávač, nadstavec, izby, vrecko, odloženie).</p></div></details>
+<details class="q"><summary>Čo je persona a čo o primárnom používateľovi zisťuješ?</summary><div><p>Fiktívny, ale realistický a výskumom podložený opis typického používateľa. Zisťuješ hlavný cieľ, skúsenosti a znalosti, potreby, obmedzenia a problémy a zdroje informácií.</p></div></details>
+<details class="q"><summary>Aké kroky má analýza existujúcich riešení?</summary><div><p>Názov a odkaz, reálne vyskúšať, zachytiť obrazovky, silné a slabé stránky, zaužívané vzory a rozdiely, dôsledky pre vlastný návrh.</p></div></details>
+<details class="q"><summary>Čo je mapa domény a čo ňou nie je?</summary><div><p>Zachytáva pojmy, akcie a vzťahy z pohľadu používateľa. Nie je to mapa webu, scenár ani dátový model systému.</p></div></details>
+<details class="q"><summary>Čo obsahuje konceptuálny model UI?</summary><div><p>Úlohy, objekty, vzťahy, atribúty, akcie nad objektmi, akcie nad viacerými objektmi a pojmy. Bez implementačných detailov.</p></div></details>
+<details class="q"><summary>Sprav OAA pre knižnicu.</summary><div><p>Objekty: kniha, čitateľ, výpožička, rezervácia. Vlastnosti: názov, autor, stav, dátum vrátenia. Operácie: vyhľadať, požičať, rezervovať, predĺžiť, vrátiť. Vzťahy: čitateľ má výpožičky, výpožička sa týka knihy.</p></div></details>
+<details class="q"><summary>Vysvetli rozdiel medzi mentálnym modelom, konceptuálnym modelom UI, konceptuálnym modelom systému a modelom interakcie.</summary><div><p>Mentálny je predstava používateľa. Konceptuálny model UI ukazuje systém z pohľadu používateľa (objekty a akcie). Konceptuálny model systému ukazuje pohľad programátora. Model interakcie opisuje priebeh dialógu (7 fáz akcie).</p></div></details>
+<details class="q"><summary>Napíš user story v správnom formáte a povedz, prečo má ID.</summary><div><p>„Ako tvorca titulkov chcem nahrať titulky, aby boli zverejnené.“ ID (PP01) prepája príbeh so scenármi, prototypom a testovaním.</p></div></details>
+<details class="q"><summary>Čo obsahuje hlavný scenár a aké situácie rieši problémový scenár?</summary><div><p>Hlavný: východiskový stav a predpoklady, kroky, očakávaný výsledok každého kroku, úspešný koncový stav. Problémový: chybný vstup, nedostupná služba, prázdny stav, chýbajúce oprávnenie, prerušenie alebo návrat.</p></div></details>
+<details class="q"><summary>Ako vyzerá mapa scenára?</summary><div><p>Hore je persona a cieľ. Kroky sú na lístkoch zľava doprava a prepojené. Pod každým krokom je očakávaný výsledok, otázky a možné problémy. Hlavný a problémový scenár majú inú farbu.</p></div></details>
 </div>
 
 <h3>Samotest na večer</h3>
 <ul class="todo" data-day="2">
 <li><label><input type="checkbox" id="d2-s1"><span>Na všetky otázky dňa 2 som odpovedal správne bez rozbaľovania</span></label></li>
-<li><label><input type="checkbox" id="d2-s2"><span>Ráno som zopakoval zoznamy z dňa 1 (Norman, 7 fáz, zákony)</span></label></li>
+<li><label><input type="checkbox" id="d2-s2"><span>Ráno som zopakoval zoznamy z dňa 1 (štýly interakcie, Norman, 7 fáz)</span></label></li>
 </ul>
 </div></section>
 
 <!-- ======================= DEŇ 3 ======================= -->
 <section class="band dayhead" id="den-3"><div class="wrap">
-<h2>Deň 3: prototypy, heuristiky a testovanie</h2>
-<div class="meta"><span><b>Okruhy</b> 6, 7, 8</span><span><b>Zdroje</b> P4, P5, P6, C5–C8</span><span><b>Čas</b> 4 h, z toho polovica okruh 8</span></div>
+<h2>Deň 3: prototypy, použiteľnosť a vyhodnocovanie</h2>
+<div class="meta"><span><b>Okruhy</b> 6, 7, 8</span><span><b>Slajdy</b> <a href="https://kurzy.kpi.fei.tuke.sk/ux/slides-2026/05.html">P5</a>, <a href="https://kurzy.kpi.fei.tuke.sk/ux/slides-2026/04.html">P4</a>, <a href="https://kurzy.kpi.fei.tuke.sk/ux/slides-2026/06.html">P6</a>, <a href="https://kurzy.kpi.fei.tuke.sk/ux/labs/05.html">C5</a>, <a href="https://kurzy.kpi.fei.tuke.sk/ux/labs/06.html">C6</a>, <a href="https://kurzy.kpi.fei.tuke.sk/ux/labs/08.html">C8</a></span><span><b>Čas</b> 4 h, z toho polovica okruh 8</span></div>
 </div></section>
 <section class="band okruh"><div class="wrap">
 <span class="tag">Okruh 6</span>
 <h3>Prototypovanie</h3>
-<p>Prototyp je hmatateľná, zjednodušená podoba návrhu, s ktorou môžu používatelia a tím rýchlo a lacno komunikovať. Slúži na overenie nápadov a testovanie použiteľnosti ešte pred drahou implementáciou. Je základom iteratívneho návrhu.</p>
+<p>Prototyp slúži na <b>overenie nápadov</b> skôr, než sa začne drahá implementácia. Prednáška cituje Dona Normana: zlyhávaj často a rýchlo („fail often, fail fast“). Je základom iteratívneho návrhu: náčrt → test → úprava.</p>
+<p><b>Typy prototypov podľa realizácie (P5):</b></p>
 <ul>
-<li><b>Podľa realizácie:</b> fyzický a papierový (papier, kartón, maketa), digitálny (klikateľné obrazovky vo Figme), kódový (HTML/JS, reálna logika). Wizard of Oz: systém predstiera funkčnosť, ktorú v skutočnosti ovláda človek.</li>
-<li><b>Podľa rozsahu:</b> horizontálny (veľa funkcií, ale plytko, bez logiky) a vertikálny (jedna funkcia do hĺbky, celý tok).</li>
-<li><b>Podľa vernosti:</b></li>
+<li><b>Papierový:</b> drôtové modely (wireframy) kreslené na papier, lacné a rýchle. Patria sem aj samolepiace lístky (sticky notes).</li>
+<li><b>Fyzický:</b> kartón, 3D tlač, elektronika (Arduino, Raspberry Pi).</li>
+<li><b>Digitálny:</b> klikateľný prototyp vo Figme (aj PowerPoint s odkazmi, Pencil Project, Pidoco, Balsamiq).</li>
+<li><b>Generovaný a kódový:</b> Figma Make (AI na rýchle prototypy, statické obrazovky a funkčný kód UI) a export do Reactu (C9).</li>
 </ul>
-<div class="scroll"><table class="stack"><thead><tr><th></th><th>Low-fidelity</th><th>High-fidelity</th></tr></thead><tbody>
-<tr><td>Podoba</td><td>náčrty, papier, wireframy</td><td>vizuálne dotiahnuté, interaktívne, vyzerá ako finálny produkt</td></tr>
-<tr><td>Zameranie</td><td>štruktúra, obsah, tok</td><td>detaily interakcie, vizuál, mikrointerakcie</td></tr>
-<tr><td>Kedy</td><td>skoré fázy, rýchle overenie konceptu</td><td>neskoré fázy, overenie pred implementáciou</td></tr>
-<tr><td>Výhody</td><td>rýchle, lacné, ľudia sa neboja kritizovať</td><td>realistické testy, podklad pre vývojárov</td></tr>
-<tr><td>Nevýhody</td><td>málo detailov, obmedzená interakcia</td><td>drahé, pomalé zmeny, ľudia riešia farby namiesto toku</td></tr>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>Nízka vernosť (low-fi)</th><th>Vysoká vernosť (high-fi)</th></tr></thead><tbody>
+<tr><td>Podoba</td><td>schématické nákresy bez detailov, jednoduché tvary, textové zástupné symboly, minimum farieb</td><td>podrobný návrh, ktorý vyzerá ako produkt (Figma so Simple Design System)</td></tr>
+<tr><td>Kedy</td><td>začiatok dizajnu (C5)</td><td>neskoršie fázy (C6, C7), nie pixel-perfect</td></tr>
+<tr><td>Na čo</td><td>štruktúra, tok, overenie konceptu, alternatívy interakcie</td><td>detaily interakcie, stavy, spätná väzba, testovanie s používateľmi (C8)</td></tr>
+<tr><td>Výhody</td><td>rýchle, lacné, ľahko sa zahadzuje</td><td>realistický test, podklad pre vývoj</td></tr>
+<tr><td>Nevýhody</td><td>málo detailov a interakcie</td><td>drahšie, zmeny trvajú dlhšie</td></tr>
 </tbody></table></div>
-<p>Prototyp, ktorý treba odovzdať zajtra, bude low-fidelity. Bežný postup je náčrt → wireframe → UXWF → klikateľný high-fi prototyp → kód.</p>
 <ul>
-<li><b>Wireframe (drôtový model)</b> je schematická kostra obrazovky. Rieši rozloženie a hierarchiu obsahu, nie grafiku.</li>
-<li><b>UXWF (UX wireflow, diagram postupnosti obrazoviek)</b> sú wireframy obrazoviek spojené šípkami, ktoré ukazujú prechody (na čo kliknem → kam sa dostanem). Odhaľuje slepé uličky a chyby v toku.</li>
-<li>Rozdiel: UXWF ukazuje <b>tok obrazoviek</b>, prototyp ukazuje, <b>ako to vyzerá a funguje</b>, a konceptuálny model ukazuje <b>objekty a vzťahy</b> bez vizuálu.</li>
+<li><b>Wireframing</b> je proces tvorby schématických nákresov. Jednotlivé nákresy sa volajú wireframes (drôtové modely).</li>
+<li><b>Diagram postupnosti obrazoviek (UXWF, wireflow)</b> je prepojený diagram stavov a akcií používateľa bez vizuálnych detailov. Ukazuje interakciu a prechody medzi obrazovkami, všetky obrazovky aj akcie. Na cvičení bol povinným výstupom.</li>
+<li><b>Papierový prototyp (C5):</b> kartička pre každý stav, označená ID príbehu a číslom kroku scenára. Šípky ukazujú akciu, nasledujúci stav, vetvenie pre problémový scenár a návrat alebo opravu. Dve alternatívy dôležitej interakcie sa musia líšiť spôsobom vykonania, nielen vzhľadom. Kontroluje sa: dokončenie hlavného scenára, problémový stav, spätná väzba pri každej akcii, konzistentné pojmy, čitateľnosť.</li>
+<li><b>Určenie prototypov v iteratívnom procese:</b> papierový (low-fi) → digitálny v1 (high-fi, Simple Design System) → test s 5 používateľmi → v1.1 → Figma Make → React (finálny).</li>
+<li>Prototyp, ktorý treba odovzdať zajtra, bude low-fi.</li>
 </ul>
 
 <span class="tag" style="margin-top:34px">Okruh 7</span>
-<h3>Použiteľnosť a doménová použiteľnosť</h3>
-<p><b>Použiteľnosť</b> (ISO 9241-11) je miera, do akej konkrétni používatelia dosiahnu konkrétne ciele v danom kontexte <b>efektívne, účinne a so spokojnosťou</b>. Nielsenových 5 komponentov:</p>
+<h3>Použiteľnosť</h3>
+<p><b>Použiteľnosť</b> vyjadruje, či používatelia dokážu s rozhraním dosiahnuť svoje ciele <b>úspešne, efektívne a s primeranou spokojnosťou</b> (P6, ISO 9241-11). Nielsenových 5 zložiek (Usability 101):</p>
 <ol>
 <li><b>Naučiteľnosť:</b> ako rýchlo zvládne základné úlohy nováčik.</li>
-<li><b>Efektivita:</b> ako rýchlo pracuje skúsený používateľ.</li>
-<li><b>Zapamätateľnosť:</b> či si to pamätá po prestávke.</li>
+<li><b>Efektívnosť:</b> ako rýchlo pracuje skúsený používateľ.</li>
+<li><b>Zapamätateľnosť:</b> či vie systém používať po prestávke.</li>
 <li><b>Chyby:</b> koľko chýb robí, aké sú vážne a ako ľahko sa z nich zotaví.</li>
 <li><b>Spokojnosť:</b> či je používanie príjemné.</li>
 </ol>
-<p><b>Doménová použiteľnosť</b> vyjadruje, ako dobre rozhranie zodpovedá doméne. Aspekty: doménový obsah (správne pojmy), primeraná úroveň špecifickosti, konzistentnosť, jazykové bariéry (preklad, lokalizácia) a chyby (gramatika, terminológia). Odporúčania: jazyk používateľa, tooltipy k doménovo špecifickým funkciám, konzistentné štítky formulárov.</p>
+<h3>Doménová použiteľnosť (Bačíková, Porubän)</h3>
+<p>Doménová použiteľnosť hovorí o tom, nakoľko terminológia rozhrania zodpovedá terminológii domény. Má <b>5 aspektov</b>: doménový obsah, primeraná úroveň špecifickosti, konzistentnosť, jazykové bariéry a chyby. Pravidlá:</p>
+<ul>
+<li>používať jazyk používateľa a mapovať akcie rozhrania na reálne úlohy a vzťahy,</li>
+<li>dávať tooltipy ikonkovým tlačidlám, menu a doménovo špecifickým funkciám,</li>
+<li>konzistentne používať štítky formulárov,</li>
+<li>nepreháňať zovšeobecňovanie, vyhnúť sa gramatickým chybám a lokalizovať celé rozhranie.</li>
+</ul>
 <h3>10 Nielsenových heuristík</h3>
 <div class="scroll"><table class="stack"><thead><tr><th>Heuristika</th><th>Význam</th><th>Príklad porušenia</th></tr></thead><tbody>
 <tr><td>1. Viditeľnosť stavu systému</td><td>používateľ vždy vie, čo sa deje</td><td>upload bez progress baru</td></tr>
-<tr><td>2. Zhoda so skutočným svetom</td><td>jazyk a poradie ako v realite</td><td>chybová hláška „Error 0x80070005“</td></tr>
+<tr><td>2. Zhoda so skutočným svetom</td><td>jazyk a poradie ako v realite</td><td>hláška „Error 0x80070005“</td></tr>
 <tr><td>3. Kontrola a sloboda používateľa</td><td>späť, zrušiť, undo, núdzový východ</td><td>sprievodca bez tlačidla Späť</td></tr>
-<tr><td>4. Konzistentnosť a štandardy</td><td>rovnaké veci vyzerajú a fungujú rovnako, platformové konvencie</td><td>„Uložiť“ raz vľavo, raz vpravo</td></tr>
-<tr><td>5. Prevencia chýb</td><td>radšej chybe zabrániť ako ju hlásiť</td><td>zmazanie bez potvrdenia, voľný text namiesto výberu dátumu</td></tr>
-<tr><td>6. Rozpoznanie namiesto zapamätania</td><td>možnosti sú viditeľné, nič netreba držať v hlave</td><td>treba si pamätať kód z predošlej obrazovky</td></tr>
-<tr><td>7. Flexibilita a efektivita</td><td>skratky pre expertov, prispôsobenie</td><td>žiadne klávesové skratky v editore</td></tr>
-<tr><td>8. Estetický a minimalistický dizajn</td><td>žiadne nepotrebné informácie</td><td>preplnená domovská stránka</td></tr>
-<tr><td>9. Rozpoznanie, diagnóza a oprava chýb</td><td>chyba v bežnom jazyku, s príčinou a riešením</td><td>„Neplatný vstup“ bez vysvetlenia</td></tr>
-<tr><td>10. Pomoc a dokumentácia</td><td>keď treba, ľahko nájditeľná a k úlohe</td><td>žiadna nápoveda pri zložitom formulári</td></tr>
+<tr><td>4. Konzistentnosť a štandardy</td><td>rovnaké veci vyzerajú a fungujú rovnako, konvencie platformy</td><td>„Uložiť“ raz vľavo, raz vpravo</td></tr>
+<tr><td>5. Prevencia chýb</td><td>radšej chybe zabrániť, ako ju hlásiť</td><td>zmazanie bez potvrdenia</td></tr>
+<tr><td>6. Rozpoznanie namiesto zapamätania</td><td>možnosti sú viditeľné</td><td>treba si pamätať kód z predošlej obrazovky</td></tr>
+<tr><td>7. Flexibilita a efektivita</td><td>skratky pre expertov</td><td>žiadne klávesové skratky</td></tr>
+<tr><td>8. Estetický a minimalistický dizajn</td><td>nič nepotrebné</td><td>preplnená domovská stránka</td></tr>
+<tr><td>9. Pomoc pri rozpoznaní, diagnóze a oprave chýb</td><td>chyba v bežnom jazyku s príčinou a riešením</td><td>„Neplatný vstup“ bez vysvetlenia</td></tr>
+<tr><td>10. Pomoc a dokumentácia</td><td>ľahko nájditeľná, k úlohe</td><td>žiadna nápoveda pri zložitom formulári</td></tr>
 </tbody></table></div>
-<p>Okruh 7 v spolužiakovom dokumente obsahuje aj prístupnosť, mobilnú použiteľnosť a dizajnový jazyk. Tie sú v okruhoch 2026 presunuté do 9–11 a nájdeš ich v dni 4.</p>
+<p><b>Shneidermanových 8 zlatých pravidiel</b> je v zdrojoch P4: konzistentnosť, univerzálna použiteľnosť (skratky pre expertov), informatívna spätná väzba, dialógy s jasným ukončením, prevencia chýb, jednoduché vrátenie akcií, pocit kontroly u používateľa a nízka záťaž krátkodobej pamäte.</p>
+<p>Okruh 7 v spolužiakovom dokumente obsahuje aj prístupnosť, metafory, responzívnosť a dizajnový jazyk. V P4 sú tiež, ale okruhy 2026 ich zaraďujú inam, preto ich nájdeš v dni 1 a 4.</p>
 
 <span class="tag" style="margin-top:34px">Okruh 8</span>
+<h3>Vyhodnocovanie: cieľ a výber metódy (P6)</h3>
+<p>Overujeme, či používatelia dosiahnu ciele úspešne, efektívne a s primeranou spokojnosťou. Cieľom je nájsť problémy použiteľnosti, merať výkon a spokojnosť a porovnať návrhy alebo prototypy. Hodnotí sa <b>počas celého životného cyklu</b>: pri výskume, pri papierovom a digitálnom prototype, počas implementácie aj po nasadení. <b>Formatívne</b> hodnotenie počas návrhu hľadá problémy na zlepšenie, <b>sumatívne</b> na konci hodnotí výsledok.</p>
+<p>Metódu volíme podľa výskumnej otázky, fázy návrhu a potrebného typu dát. Prednáška uvádza štyri skupiny: <b>expertná inšpekcia</b> (problémy hľadá UX špecialista), <b>testovanie použiteľnosti</b> (používatelia plnia úlohy), <b>pozorovanie v teréne</b> (práca v prirodzenom kontexte) a <b>experiment</b> (porovnanie výkonu variantov).</p>
 <h3>Inšpekčné vs testovacie metódy</h3>
-<div class="scroll"><table class="stack"><thead><tr><th></th><th>Inšpekčné</th><th>Testovacie</th></tr></thead><tbody>
-<tr><td>Kto hodnotí</td><td>experti, bez používateľov</td><td>reálni používatelia, expert pozoruje</td></tr>
-<tr><td>Metódy</td><td>heuristická evaluácia, kognitívny prechod (cognitive walkthrough), kontrola podľa guidelines/noriem, inšpekcia konzistencie a vlastností</td><td>testovanie použiteľnosti v labe, v teréne (field study), na diaľku (remote), A/B testovanie</td></tr>
-<tr><td>Výhody</td><td>rýchle, lacné, aj nad nákresmi</td><td>reálne problémy reálnych ľudí</td></tr>
-<tr><td>Nevýhody</td><td>expert nie je používateľ, falošné nálezy</td><td>drahšie, pomalšie, nábor ľudí</td></tr>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>Inšpekčné (bez používateľov)</th><th>Testovacie (s používateľmi)</th></tr></thead><tbody>
+<tr><td>Kto</td><td>UX špecialista alebo expert</td><td>reprezentatívni účastníci, výskumník pozoruje</td></tr>
+<tr><td>Metódy</td><td>kognitívny priechod, heuristická evaluácia, kontrola podľa odporúčaní (guidelines review)</td><td>testovanie použiteľnosti (laboratórne, terénne, vzdialené, guerillové), experimenty (A/B, split URL, multivariačný)</td></tr>
+<tr><td>Výhody</td><td>rýchle, lacné, dá sa robiť aj nad nákresmi</td><td>reálne problémy reálnych ľudí</td></tr>
+<tr><td>Nevýhody</td><td>expert nie je používateľ</td><td>drahšie, treba získať účastníkov</td></tr>
 </tbody></table></div>
 <ul>
-<li><b>Heuristická evaluácia:</b> 3–5 expertov nezávisle prechádza UI, hľadá porušenia heuristík a hodnotí ich závažnosť.</li>
-<li><b>Kognitívny prechod:</b> expert krok po kroku simuluje nového používateľa pri konkrétnej úlohe. Pri každom kroku sa pýta: Bude vedieť, čo má urobiť? Uvidí ovládací prvok? Spojí ho s cieľom? Pochopí spätnú väzbu? Zameriava sa na naučiteľnosť.</li>
-<li><b>Kontrola podľa guidelines:</b> porovnanie s normami a príručkami (layout, terminológia, hlásenia, menu).</li>
-<li><b>A/B test:</b> dve verzie na veľkej vzorke, meria sa napríklad konverzia. Je kvantitatívny.</li>
+<li><b>Kognitívny priechod:</b> špecialista prechádza scenár krok po kroku z pohľadu nového používateľa a pri každom kroku sa pýta štyri otázky: (1) vie používateľ, čo chce dosiahnuť? (2) všimne si správnu akciu? (3) pochopí, že ho akcia vedie k cieľu? (4) rozpozná z odozvy, že postupuje správne? Cieľom je overiť naučiteľnosť a intuitívnosť.</li>
+<li><b>Heuristická evaluácia:</b> odborníci kontrolujú produkt podľa princípov použiteľnosti (napr. Nielsenových heuristík), ako pri debugovaní dizajnu.</li>
+<li><b>Kontrola podľa odporúčaní:</b> súlad s normou, odporúčaniami alebo dizajnovým systémom v rozložení, terminológii a správach, ovládaní a odozve, pomoci a dokumentácii.</li>
+<li><b>Testovanie použiteľnosti:</b> reprezentatívni účastníci plnia realistické úlohy. Sledujeme úspešnosť, problémy, chyby a zaváhania, čas a úsilie, reakcie a spokojnosť. Vysvetľuje, <b>prečo</b> je problém.</li>
+<li><b>Experiment:</b> kontrolovane porovnáva varianty. <b>A/B test</b> porovnáva dva alebo viac variantov, <b>split URL</b> varianty na rôznych adresách a <b>multivariačný test</b> kombinácie prvkov. Meria, <b>aký veľký</b> je rozdiel.</li>
 </ul>
-<h3>Metódy zberu dát</h3>
-<div class="scroll"><table class="stack"><thead><tr><th>Metóda</th><th>Výhoda</th><th>Nevýhoda</th></tr></thead><tbody>
-<tr><td>Myslenie nahlas (think aloud)</td><td>vidíme, prečo používateľ koná</td><td>spomaľuje, je neprirodzené, skresľuje časy</td></tr>
-<tr><td>Priame pozorovanie</td><td>reálne správanie</td><td>pozorovaný sa správa inak (Hawthornov efekt)</td></tr>
-<tr><td>Papier a ceruzka (poznámky)</td><td>lacné, hneď použiteľné</td><td>neúplné, závisí od pozorovateľa</td></tr>
-<tr><td>Audio/video, záznam obrazovky</td><td>dá sa prehrať a analyzovať</td><td>časovo náročná analýza</td></tr>
-<tr><td>Logovanie (computer logging)</td><td>automatické, presné, veľa dát</td><td>chýba kontext, nevieme prečo</td></tr>
-<tr><td>Dotazník</td><td>veľa ľudí, kvantifikovateľné</td><td>povrchné, ľudia odpovedajú, ako si myslia</td></tr>
-<tr><td>Rozhovor, fokusová skupina</td><td>hĺbka, motivácie</td><td>subjektívne, náročné, skupinový tlak</td></tr>
-<tr><td>Denník používateľa</td><td>dlhodobé používanie v reálnom kontexte</td><td>ľudia zabúdajú zapisovať</td></tr>
+<h3>Zber dát</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Spôsob záznamu</th><th>Výhoda</th><th>Nevýhoda</th></tr></thead><tbody>
+<tr><td>Poznámky pozorovateľa</td><td>rýchle</td><td>selektívne</td></tr>
+<tr><td>Zvuk a video</td><td>zachytia kontext</td><td>môžu rušiť</td></tr>
+<tr><td>Záznam obrazovky</td><td>zachytí priebeh interakcie</td><td>časovo náročná analýza</td></tr>
+<tr><td>Interakčné udalosti a logy</td><td>automatické</td><td>ťažšie sa interpretujú, chýba „prečo“</td></tr>
+<tr><td>Denník používateľa</td><td>dlhodobá skúsenosť</td><td>ľudia zabúdajú zapisovať</td></tr>
 </tbody></table></div>
+<p><b>Metódy získavania dát:</b> testovanie použiteľnosti, pozorovanie, rozhovor, dotazník, fokusová skupina, denníková štúdia, experiment.</p>
+<ul>
+<li><b>Fokusová skupina:</b> moderovaná diskusia o postojoch a očakávaniach. Hodí sa na názory, jazyk používateľov a hľadanie hypotéz. Nehodí sa na overenie, či používateľ rozhranie zvládne, ani na meranie výkonu.</li>
+<li><b>Dotazníky a prieskumy:</b> potreby, preferencie, hodnotenie funkcií, spokojnosť, vnímaná náročnosť a charakteristiky respondentov. Môžu mať škály aj otvorené otázky.</li>
+<li><b>Pozorovanie:</b> <b>priame</b> (výskumník je prítomný) alebo <b>nepriame</b> (video, záznam obrazovky, eye tracking, logy). Ukazuje, čo ľudia skutočne robia, nielen čo hovoria.</li>
+<li><b>Myslenie nahlas</b> (C8): účastník počas úlohy hovorí, čo si myslí. Vidíme dôvody jeho konania, ale je to neprirodzené a spomaľuje to.</li>
+</ul>
 <h3>Meranie výkonu a SUS</h3>
-<p>Metriky výkonu: čas na úlohu, úspešnosť dokončenia, počet a typ chýb, počet krokov a kliknutí, naučiteľnosť (zlepšenie medzi pokusmi). Subjektívne metriky: spokojnosť a dotazníky.</p>
-<p><b>SUS (System Usability Scale):</b> 10 výrokov striedavo pozitívnych a negatívnych, Likertova škála 1–5. Výpočet: pri <b>nepárnych</b> výrokoch (odpoveď − 1), pri <b>párnych</b> (5 − odpoveď), súčet × 2,5 = <b>0–100</b>. Priemer je <mark>68</mark>. Nad 68 je nadpriemer a nad ~80 výborné. Skóre nie je percento.</p>
-<p>Príklad: odpovede 4,2,4,1,5,2,4,2,4,1 → nepárne (3+3+4+3+3) = 16, párne (3+4+3+3+4) = 17, spolu 33 × 2,5 = <b>82,5</b>.</p>
-<h3>Netradičné metódy a počty účastníkov</h3>
-<p>Netradičné metódy: eye tracking (heatmapy, kam sa ľudia pozerajú), biometria (tep, vodivosť kože, mimika), card sorting (ľudia triedia kartičky, slúži na informačnú architektúru), first-click test, guerilla testing (rýchlo a lacno s náhodnými ľuďmi), Wizard of Oz, 5-sekundový test, metóda „the user is drunk“.</p>
-<div class="scroll"><table class="stack"><thead><tr><th>Cieľ / metóda</th><th>Počet účastníkov</th></tr></thead><tbody>
-<tr><td>Kvalitatívny test použiteľnosti (hľadanie problémov)</td><td>5 na každú iteráciu</td></tr>
-<tr><td>Heuristická evaluácia</td><td>3–5 expertov</td></tr>
-<tr><td>Kvantitatívna štúdia, metriky</td><td>aspoň 20 (ideálne 30+)</td></tr>
-<tr><td>Card sorting</td><td>aspoň 15</td></tr>
-<tr><td>Eye tracking (stabilné heatmapy)</td><td>39</td></tr>
+<p><b>Metriky (P6):</b> <b>úspešnosť</b> (dokončenie úlohy), <b>efektívnosť</b> (čas, počet krokov, úsilie), <b>chyby</b> (počet, frekvencia, závažnosť), <b>naučiteľnosť</b> (zlepšenie pri opakovaní), <b>zapamätateľnosť</b> (výkon po prestávke) a <b>spokojnosť</b> (hodnotenie po úlohe, Likertova škála, sémantický diferenciál, SUS). Spokojnosť dopĺňa výkon, ale sama nedokazuje, že úloha bola zvládnutá.</p>
+<p><b>SUS (System Usability Scale):</b> 10 štandardných výrokov, 5 možností od úplného nesúhlasu po úplný súhlas. Výsledok je 0–100 a <b>nie je to percento</b>. Interpretuje sa vzhľadom na vzorku a kontext. Bežne sa za priemer považuje 68. Vzorec zo slajdov:</p>
+<p><span class="formula">X = (súčet nepárnych položiek) − 5</span> &nbsp; <span class="formula">Y = 25 − (súčet párnych položiek)</span> &nbsp; <span class="formula">SUS = (X + Y) × 2,5</span></p>
+<p>Je to to isté ako nepárne (odpoveď − 1) a párne (5 − odpoveď). Príklad: 4,2,4,1,5,2,4,2,4,1 → nepárne 21 − 5 = 16, párne 25 − 8 = 17, (16 + 17) × 2,5 = <b>82,5</b>.</p>
+<h3>Ďalšie (netradičné) metódy podľa otázky</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Otázka</th><th>Metóda</th></tr></thead><tbody>
+<tr><td>Kam používateľ klikne najprv?</td><td>test prvého kliknutia (first-click), aj na wireframe. Overí, či architektúra a hierarchia vedú správne</td></tr>
+<tr><td>Ako zoskupuje obsah?</td><td>card sorting, pri otvorenom type aj pomenúva skupiny. Pomáha s informačnou architektúrou a navigáciou</td></tr>
+<tr><td>Kam sa pozerá?</td><td>eye tracking: tepelné mapy, dráhy sakád, gazeploty</td></tr>
+<tr><td>Ako vníma použiteľnosť?</td><td>SUS</td></tr>
+<tr><td>Ktorý variant je lepší?</td><td>A/B test</td></tr>
+<tr><td>Je hierarchia jasná aj pri zhoršenej pozornosti?</td><td>metóda „používateľ je opitý“: rýchla kontrola hierarchie, čitateľnosti a hlavných akcií, nenahrádza test</td></tr>
+<tr><td>Nemám čas ani peniaze</td><td>guerillové testovanie s dostupnými ľuďmi: zjavné problémy, výsledky sa nedajú zovšeobecniť</td></tr>
 </tbody></table></div>
-<h3>Postup testovania</h3>
+<h3>Počet účastníkov</h3>
+<ul>
+<li><b>Kvalitatívne testovanie použiteľnosti:</b> zhruba <b>5 na jednu cieľovú skupinu a iteráciu</b>. Je to východisko na hľadanie problémov, nie záruka spoľahlivého merania.</li>
+<li><b>Kvantitatívne testovanie a porovnávanie variantov:</b> podľa požadovanej presnosti a štatistickej sily, teda väčšia vzorka a štatistické vyhodnotenie (kalkulačka veľkosti vzorky pre A/B).</li>
+<li><b>Card sorting:</b> podľa rozsahu informačnej architektúry a rozmanitosti používateľov.</li>
+<li><b>Eye tracking:</b> podľa výskumnej otázky a požadovanej stability výsledkov.</li>
+</ul>
+<p class="note">Čísla 20, 15 a 39 zo spolužiakovho dokumentu sú z NN/g a prednáška 2026 ich neuvádza. Na teste odpovedaj podľa slajdov.</p>
+<h3>Postup testovania, prostredie, záznam, vyhodnotenie</h3>
 <ol>
-<li><b>Príprava:</b> ciele testu, výber metódy, scenáre úloh, nábor účastníkov podľa person (nie z tímu), pilotný test.</li>
-<li><b>Prostredie:</b> laboratórium (kontrolované, ale neprirodzené), terén (reálny kontext), remote (lacné, prirodzené prostredie, menej kontroly).</li>
-<li><b>Priebeh:</b> privítanie, súhlas, „testujeme systém, nie vás“, plnenie úloh, moderátor nenapovedá, debriefing a dotazník (napr. SUS).</li>
-<li><b>Záznam:</b> poznámky s časovými značkami, audio/video, záznam obrazovky s tvárou, logy, eye tracking.</li>
-<li><b>Vyhodnotenie:</b> zoznam problémov, závažnosť (kritická, vážna, kozmetická), metriky vs ciele, odporúčania a ďalšia iterácia.</li>
+<li><b>Cieľ a výskumné otázky.</b></li>
+<li><b>Príprava scenárov, úloh a záznamu.</b> Účastník dostane situáciu a úlohu, nie postup, pretože sa testuje objaviteľnosť a naučiteľnosť (C8). Pripraví sa protokol s očakávanými krokmi.</li>
+<li><b>Získanie účastníkov:</b> reprezentujú cieľovú skupinu a nie sú zapojení do návrhu ani vývoja. Odlišné skupiny sa testujú osobitne. Výskumník ani dizajnér nie sú používateľ. Kolegovia môžu pomôcť pri pilote.</li>
+<li><b>Pilotné a hlavné testovanie:</b> súhlas so záznamom, myslenie nahlas, nezasahovať. Sleduje sa, kde sa účastník zastavil alebo vrátil, nesprávne interpretácie, odchýlky od scenára, chyby a neistota. Po teste nasledujú otázky na dôvody rozhodnutí.</li>
+<li><b>Analýza:</b> zoskupiť pozorovania, opísať problém a príčinu, určiť frekvenciu a závažnosť, oddeliť pozorované problémy od domnienok.</li>
+<li><b>Úprava návrhu a nové overenie:</b> navrhnúť zmenu, priradiť ju k obrazovke a scenáru, upraviť prototyp a znova testovať.</li>
 </ol>
+<p><b>Prostredie:</b> <b>laboratórne</b> (kontrolované podmienky), <b>terénne</b> (prirodzený kontext), <b>vzdialené</b> (moderované alebo nemoderované, zdieľanie a záznam obrazovky, 15–30 minút, 3–5 úloh, menej kontroly; nástroje UXTweak, Maze, UserTesting, Loop11) a <b>guerillové</b>.</p>
 
 <h3>Úlohy dňa</h3>
 <ul class="todo" data-day="3">
-<li><label><input type="checkbox" id="d3-t1"><span>Prečítané slajdy P5, C5–C7 (prototypy, UXWF)</span></label></li>
-<li><label><input type="checkbox" id="d3-t2"><span>Prečítané slajdy P4, P6, C8 (heuristiky, testovanie)</span></label></li>
-<li><label><input type="checkbox" id="d3-t3"><span>Vo svojom Figma projekte viem ukázať wireframe, UXWF a high-fi prototyp</span></label></li>
-<li><label><input type="checkbox" id="d3-t4"><span>Viem 10 heuristík naspamäť a ku každej príklad porušenia</span></label></li>
-<li><label><input type="checkbox" id="d3-t5"><span>Ručne som vypočítal SUS skóre z vymyslených odpovedí</span></label></li>
+<li><label><input type="checkbox" id="d3-t1"><span>Prešiel som P5 (časť prototypovanie), C5 a C6</span></label></li>
+<li><label><input type="checkbox" id="d3-t2"><span>Prešiel som P4 a P6 a C8 (použiteľnosť, vyhodnocovanie)</span></label></li>
+<li><label><input type="checkbox" id="d3-t3"><span>Vo svojom Figma projekte viem ukázať wireflow, papierový a digitálny prototyp</span></label></li>
+<li><label><input type="checkbox" id="d3-t4"><span>Viem 10 heuristík a 4 otázky kognitívneho priechodu naspamäť</span></label></li>
+<li><label><input type="checkbox" id="d3-t5"><span>Ručne som vypočítal SUS podľa vzorca zo slajdov</span></label></li>
 </ul>
 
 <div class="qhead"><h3>Otázky na precvičenie</h3><button type="button" data-toggle="q3">Rozbaliť všetky</button></div>
 <div id="q3">
-<details class="q"><summary>Typy prototypov podľa realizácie a podľa vernosti?</summary><div><p>Realizácia: fyzický a papierový, digitálny (klikateľný), kódový. Vernosť: low-fi (náčrty, wireframy) a high-fi (vyzerá ako finálny produkt). Rozsah: horizontálny a vertikálny.</p></div></details>
-<details class="q"><summary>Prototyp musíš odovzdať zajtra. Aký zvolíš a prečo?</summary><div><p>Low-fidelity, pretože je rýchly a lacný a overí štruktúru aj tok.</p></div></details>
-<details class="q"><summary>Aký je rozdiel medzi UXWF, prototypom a konceptuálnym modelom?</summary><div><p>UXWF je tok obrazoviek so šípkami prechodov. Prototyp ukazuje, ako to vyzerá a funguje. Konceptuálny model zachytáva objekty, akcie a vzťahy bez vizuálu.</p></div></details>
-<details class="q"><summary>Vymenuj 5 komponentov použiteľnosti podľa Nielsena a jeden vysvetli.</summary><div><p>Naučiteľnosť, efektivita, zapamätateľnosť, chyby, spokojnosť. Napríklad zapamätateľnosť: používateľ, ktorý sa vráti po prestávke, vie systém znova používať bez nového učenia.</p></div></details>
-<details class="q"><summary>Čo je doménová použiteľnosť a aké má aspekty?</summary><div><p>Ide o to, ako rozhranie zodpovedá doméne. Aspekty: doménový obsah, primeraná špecifickosť, konzistentnosť, jazykové bariéry, chyby.</p></div></details>
-<details class="q"><summary>Vymenuj 10 Nielsenových heuristík.</summary><div><p>Viditeľnosť stavu, zhoda so skutočným svetom, kontrola a sloboda, konzistentnosť a štandardy, prevencia chýb, rozpoznanie namiesto zapamätania, flexibilita a efektivita, estetický a minimalistický dizajn, pomoc pri chybách, pomoc a dokumentácia.</p></div></details>
-<details class="q"><summary>Formulár zmaže všetky údaje pri jednej chybe a hlási „Invalid input“. Ktoré heuristiky sú porušené?</summary><div><p>Prevencia chýb, pomoc pri rozpoznaní a oprave chýb, kontrola a sloboda (nedá sa vrátiť) a zhoda so skutočným svetom (technický jazyk).</p></div></details>
-<details class="q"><summary>Aký je rozdiel medzi inšpekčnými a testovacími metódami? Vymenuj ich.</summary><div><p>Inšpekčné robia experti bez používateľov: heuristická evaluácia, kognitívny prechod, kontrola podľa guidelines. Testovacie robia reálni používatelia: test v labe, v teréne, na diaľku, A/B test.</p></div></details>
-<details class="q"><summary>Na čo sa pýta expert pri kognitívnom prechode?</summary><div><p>Bude používateľ vedieť, čo má urobiť? Uvidí správny prvok? Spojí ho so svojím cieľom? Pochopí spätnú väzbu?</p></div></details>
-<details class="q"><summary>Výhoda a nevýhoda myslenia nahlas a logovania?</summary><div><p>Pri myslení nahlas vidíme dôvody konania, ale metóda spomaľuje a skresľuje časy. Logovanie je automatické a presné, ale nepovie prečo.</p></div></details>
-<details class="q"><summary>Vypočítaj SUS: 5,1,5,2,4,1,5,1,4,2.</summary><div><p>Nepárne: 4+4+3+4+3 = 18. Párne: 4+3+4+4+3 = 18. Spolu 36 × 2,5 = 90.</p></div></details>
-<details class="q"><summary>Koľko účastníkov potrebuješ na kvalitatívny test, kvantitatívnu štúdiu, card sorting a eye tracking?</summary><div><p>5 na iteráciu, 20+ (ideálne 30), 15+, 39.</p></div></details>
-<details class="q"><summary>Vymenuj aspoň 4 netradičné metódy hodnotenia.</summary><div><p>Eye tracking, biometria, card sorting, first-click test, guerilla testing, Wizard of Oz, 5-sekundový test.</p></div></details>
-<details class="q"><summary>Popíš postup testovania od prípravy po vyhodnotenie.</summary><div><p>Ciele → metóda → scenáre úloh → nábor podľa person → pilot → test (privítanie, „testujeme systém“, úlohy, debriefing) → záznam → problémy so závažnosťou → odporúčania → iterácia.</p></div></details>
+<details class="q"><summary>Na čo slúži prototyp a aké typy podľa realizácie poznáš?</summary><div><p>Na overenie nápadov pred implementáciou. Typy: papierový (wireframy, sticky notes), fyzický (kartón, 3D tlač, Arduino), digitálny (Figma, Balsamiq), generovaný a kódový (Figma Make, React).</p></div></details>
+<details class="q"><summary>Aký je rozdiel medzi low-fi a high-fi prototypom a kedy ktorý použiješ?</summary><div><p>Low-fi sú schématické nákresy bez detailov na začiatku dizajnu, slúžia na štruktúru a tok. High-fi je podrobný návrh v neskorších fázach na detaily interakcie a testovanie.</p></div></details>
+<details class="q"><summary>Čo je diagram postupnosti obrazoviek (UXWF)?</summary><div><p>Prepojený diagram stavov (obrazoviek) a akcií používateľa bez vizuálnych detailov. Ukazuje prechody medzi obrazovkami, vetvenie a návraty.</p></div></details>
+<details class="q"><summary>Aký je rozdiel medzi UXWF, prototypom a konceptuálnym modelom?</summary><div><p>UXWF ukazuje tok obrazoviek a akcií. Prototyp ukazuje, ako to vyzerá a funguje. Konceptuálny model ukazuje objekty, vzťahy a akcie bez obrazoviek.</p></div></details>
+<details class="q"><summary>Čo musia spĺňať dve alternatívy interakcie v papierovom prototype?</summary><div><p>Musia sa líšiť spôsobom vykonania alebo usporiadaním krokov, nielen vzhľadom. Pri každej treba uviesť, čo je rovnaké, čo sa líši, výhodu a riziko, a výber zdôvodniť.</p></div></details>
+<details class="q"><summary>Vymenuj 5 zložiek použiteľnosti podľa Nielsena.</summary><div><p>Naučiteľnosť, efektívnosť, zapamätateľnosť, chyby, spokojnosť.</p></div></details>
+<details class="q"><summary>Čo je doménová použiteľnosť a aké má aspekty?</summary><div><p>Ide o súlad terminológie rozhrania s terminológiou domény. Aspekty: doménový obsah, primeraná špecifickosť, konzistentnosť, jazykové bariéry, chyby.</p></div></details>
+<details class="q"><summary>Vymenuj 10 Nielsenových heuristík.</summary><div><p>Viditeľnosť stavu, zhoda so svetom, kontrola a sloboda, konzistentnosť a štandardy, prevencia chýb, rozpoznanie namiesto zapamätania, flexibilita, minimalizmus, pomoc pri chybách, dokumentácia.</p></div></details>
+<details class="q"><summary>Formulár pri chybe zmaže všetky údaje a hlási „Invalid input“. Ktoré heuristiky sú porušené?</summary><div><p>Prevencia chýb, pomoc pri chybách, kontrola a sloboda a zhoda so skutočným svetom.</p></div></details>
+<details class="q"><summary>Aké 4 skupiny metód hodnotenia uvádza prednáška a podľa čoho vyberáš?</summary><div><p>Expertná inšpekcia, testovanie použiteľnosti, pozorovanie v teréne, experiment. Výber závisí od výskumnej otázky, fázy návrhu a typu dát.</p></div></details>
+<details class="q"><summary>Vymenuj inšpekčné metódy a vysvetli kognitívny priechod.</summary><div><p>Kognitívny priechod, heuristická evaluácia, kontrola podľa odporúčaní. Pri kognitívnom priechode expert prechádza scenár z pohľadu nováčika a pri každom kroku sa pýta: vie, čo chce? všimne si akciu? pochopí, že vedie k cieľu? rozpozná z odozvy úspech?</p></div></details>
+<details class="q"><summary>Aký je rozdiel medzi testovaním použiteľnosti a experimentom?</summary><div><p>Testovanie vysvetľuje, prečo je problém. Experiment (A/B, split URL, multivariačný) meria rozdiel medzi variantmi.</p></div></details>
+<details class="q"><summary>Vymenuj spôsoby záznamu testovania s výhodou a nevýhodou.</summary><div><p>Poznámky (rýchle, selektívne), zvuk a video (kontext, môžu rušiť), záznam obrazovky (priebeh, náročná analýza), logy (automatické, ťažko sa interpretujú), denník (dlhodobo, ľudia zabúdajú).</p></div></details>
+<details class="q"><summary>Na čo sa hodí a na čo nehodí fokusová skupina?</summary><div><p>Hodí sa na názory, jazyk a hypotézy. Nehodí sa na overenie, či používateľ rozhranie zvládne, ani na meranie výkonu.</p></div></details>
+<details class="q"><summary>Aké metriky výkonu poznáš?</summary><div><p>Úspešnosť, efektívnosť (čas, kroky, úsilie), chyby, naučiteľnosť, zapamätateľnosť, spokojnosť.</p></div></details>
+<details class="q"><summary>Vypočítaj SUS: 5,1,5,2,4,1,5,1,4,2.</summary><div><p>Nepárne: 5+5+4+5+4 = 23, X = 18. Párne: 1+2+1+1+2 = 7, Y = 18. (18 + 18) × 2,5 = 90.</p></div></details>
+<details class="q"><summary>Je SUS 70 to isté ako 70 % úspešnosť?</summary><div><p>Nie. SUS je skóre 0–100, nie percento, a interpretuje sa vzhľadom na vzorku a kontext.</p></div></details>
+<details class="q"><summary>Koľko účastníkov treba na kvalitatívny test a na porovnanie dvoch variantov?</summary><div><p>Kvalitatívny test: približne 5 na cieľovú skupinu a iteráciu. Porovnanie variantov: väčšiu vzorku podľa požadovanej presnosti a štatistickej sily.</p></div></details>
+<details class="q"><summary>Kto môže a kto nemôže byť účastníkom testu?</summary><div><p>Môžu ľudia reprezentujúci cieľovú skupinu, ktorí nie sú zapojení do návrhu ani vývoja. Nemôže výskumník ani dizajnér. Kolegovia môžu pomôcť pri pilote.</p></div></details>
+<details class="q"><summary>Popíš postup testovania použiteľnosti.</summary><div><p>Cieľ a otázky → scenáre, úlohy, záznam → účastníci → pilot a hlavný test → analýza (zoskupiť, problém a príčina, frekvencia a závažnosť) → úprava návrhu a nové overenie.</p></div></details>
+<details class="q"><summary>Aké prostredia testovania poznáš?</summary><div><p>Laboratórne (kontrola), terénne (prirodzený kontext), vzdialené (15–30 min, 3–5 úloh, menej kontroly), guerillové (rýchle a lacné, nedá sa zovšeobecniť).</p></div></details>
+<details class="q"><summary>Vymenuj aspoň 4 netradičné metódy a na akú otázku odpovedajú.</summary><div><p>First-click test (kam klikne najprv), card sorting (ako zoskupuje), eye tracking (kam sa pozerá), „používateľ je opitý“ (či je hierarchia jasná), guerilla testing.</p></div></details>
 </div>
 
 <h3>Samotest na večer</h3>
 <ul class="todo" data-day="3">
 <li><label><input type="checkbox" id="d3-s1"><span>Na všetky otázky dňa 3 som odpovedal správne bez rozbaľovania</span></label></li>
-<li><label><input type="checkbox" id="d3-s2"><span>Ráno som zopakoval tabuľku štyroch modelov a fázy UCD</span></label></li>
+<li><label><input type="checkbox" id="d3-s2"><span>Ráno som zopakoval tabuľku štyroch modelov a obsah konceptuálneho modelu UI</span></label></li>
 </ul>
 </div></section>
 
 <!-- ======================= DEŇ 4 ======================= -->
 <section class="band dayhead" id="den-4"><div class="wrap">
 <h2>Deň 4: layout, web, komponenty a React</h2>
-<div class="meta"><span><b>Okruhy</b> 9, 10, 11</span><span><b>Zdroje</b> P2, P4, P7, P9, P11, C6, C9</span><span><b>Čas</b> 2 h teória + 2 h projekt</span></div>
+<div class="meta"><span><b>Okruhy</b> 9, 10, 11</span><span><b>Slajdy</b> <a href="https://kurzy.kpi.fei.tuke.sk/ux/slides-2026/07.html">P7</a>, <a href="https://kurzy.kpi.fei.tuke.sk/ux/slides-2026/09-html.html">P9 HTML</a>, <a href="https://kurzy.kpi.fei.tuke.sk/ux/slides-2026/09-css.html">P9 CSS</a>, <a href="https://kurzy.kpi.fei.tuke.sk/ux/slides-2026/04.html">P4</a>, <a href="https://kurzy.kpi.fei.tuke.sk/ux/labs/09.html">C9</a></span><span><b>Čas</b> 2 h teória + 2 h projekt</span></div>
 </div></section>
 <section class="band okruh"><div class="wrap">
 <span class="tag">Okruh 9</span>
-<h3>Layout a vizuálna hierarchia</h3>
-<p><b>Layout</b> je usporiadanie prvkov na obrazovke tak, aby bolo rozhranie prehľadné, viedlo pozornosť a znižovalo kognitívnu záťaž. <b>Vizuálna hierarchia</b> určuje poradie, v ktorom oko číta. Vytvárajú ju veľkosť, hrúbka, farba a kontrast, umiestnenie a priestor okolo prvku. Hlavný obsah má byť dominantný.</p>
-<p><b>Gestalt princípy:</b> blízkosť (prvky blízko seba patria k sebe), podobnosť (podobné patrí k sebe), spoločná oblasť (prvky v jednom rámčeku patria k sebe), pokračovanie (oko dopĺňa línie), uzavretosť, figúra a pozadie (popredie musí byť jasne oddelené, napríklad pri modálnom okne).</p>
+<h3>Layout a vizuálna hierarchia (P7)</h3>
+<p><b>Layout</b> určuje polohu prvkov, ich veľkosť, vzájomné súvislosti, poradie čítania a správanie pri inom obsahu a veľkosti obrazovky. <b>Najprv obsah, potom rozloženie:</b> pred kreslením treba vedieť hlavný cieľ používateľa, poradie informácií, skupiny súvisiacich prvkov, primárnu a sekundárne akcie a obsah, ktorý môže pribudnúť alebo chýbať.</p>
+<p><b>Vizuálna hierarchia</b> určuje, čo si používateľ všimne ako prvé. Vytvára sa <b>veľkosťou, kontrastom, polohou, priestorom a opakovaním (konzistenciou)</b>. Obrazovka má odpovedať v poradí: <b>Kde som? Čo je najdôležitejšie? Čo môžem urobiť? Čo sa stane potom?</b> Ak vyzerá všetko rovnako dôležito, používateľ musí hierarchiu hľadať sám. Výrazná farba musí mať jasný význam a hierarchia nemá stáť iba na farbe. Izolovaný prvok pôsobí dôležitejšie a začiatok čítacieho smeru dostane pozornosť skôr.</p>
+<p><b>Kotvové objekty:</b> výrazné prvky patria do stabilných častí kompozície a primárna akcia potrebuje predvídateľnú polohu. Vizuálny stred je mierne nad geometrickým. Príklady v prednáške sú weby Apple iPhone a IKEA.</p>
+<p><b>Gestalt princípy:</b> <b>blízkosť</b> (blízke prvky patria k sebe), <b>podobnosť</b> (podobný vzhľad naznačuje podobnú funkciu), <b>spoločná oblasť</b> (hranica alebo pozadie tvorí skupinu), <b>kontinuita</b> (zarovnanie vedie pohľad), <b>figúra a pozadie</b> (dôležitý prvok sa oddelí od okolia).</p>
 <p><b>Pravidlá pre layout:</b></p>
 <ul>
-<li><b>Vnútorné ≤ vonkajšie:</b> medzera vo vnútri skupiny je menšia ako medzera medzi skupinami. Nadpis je bližšie k svojmu textu ako k predošlému bloku.</li>
-<li><b>Zarovnanie</b> na spoločné osi, <b>mriežka (grid)</b> a modulárnosť (plocha rozdelená na obdĺžniky).</li>
-<li><b>Kotvové objekty:</b> výrazné prvky blízko rohov alebo stredu. Vizuálny stred je vyššie ako geometrický.</li>
-<li><b>Biely priestor</b>, konzistentnosť a vyváženosť.</li>
-<li>Typografia stručne: 2–3 písma, dĺžka riadku ~45–75 znakov, výška riadku ~1,2–1,6 (<mark>over</mark> čísla v P7), odseky zarovnané doľava, kapitálky nie na dlhý text.</li>
+<li><b>Vnútorný ≤ vonkajší priestor:</b> prvky skupiny sú bližšie k sebe ako skupiny navzájom. Nadpis je bližšie k svojmu textu ako k predošlému bloku.</li>
+<li>Rovnaká úroveň hierarchie má rovnaký rytmus medzier.</li>
+<li><b>Zarovnanie:</b> zdieľaná hrana vytvára vzťah, text sa zarovnáva podľa jedného začiatku, náhodné odsadenia oslabujú štruktúru a optické zarovnanie môže pôsobiť lepšie ako geometrické.</li>
+<li><b>Skenovanie:</b> ľudia čítajú vo vzoroch <b>F a Z</b>, preto treba obsah usporiadať podľa dôležitosti.</li>
+<li><b>Mriežka:</b> kontajner, stĺpce, riadky, medzery a okraje. Zjednocuje zarovnanie a šírky a podporuje responzivitu. Nemusí byť viditeľná a príliš rigidná pôsobí monotónne.</li>
+<li><b>Kontrolný zoznam (6):</b> najdôležitejšie je viditeľné, skupiny sa dajú rozpoznať, zarovnanie a medzery sú konzistentné, poradie dáva zmysel aj bez CSS, layout sa prispôsobí obsahu a priestoru, funguje s klávesnicou a so zväčšeným textom.</li>
 </ul>
-<p><b>Mobilná použiteľnosť</b> rieši kontext a ergonómiu: malý displej, prst namiesto kurzora (žiadny hover), použitie v pohybe a jednou rukou. Dotykové ciele majú mať aspoň ~44–48 px, dôležité ovládanie má byť v dosahu palca, vstupov má byť čo najmenej a pri natívnych aplikáciách treba dodržať konvencie platformy (iOS, Android). <b>Responzívny dizajn</b> je technické riešenie: jeden web sa prispôsobí šírke obrazovky cez media queries, relatívne jednotky (%, rem, vw, fr), fluidnú mriežku, flexibilné obrázky a prístup mobile first.</p>
-<h3>CSS layout</h3>
+<h3>Mobilná použiteľnosť a responzívny dizajn</h3>
+<p><b>Mobilná použiteľnosť (P4):</b> cieľom je plnohodnotné zobrazenie na všetkých zariadeniach a pravidlá cieľovej platformy sa ľahko porušia. Na malých zariadeniach treba skryť menej dôležité prvky, rozdeliť obsah do viacerých krokov, umožniť minimalizovanie prvkov a prispôsobiť sa platforme (iOS, Android). Dotyková obrazovka nemá kurzor, takže neexistuje hover.</p>
+<p><b>Responzívny dizajn (P7, P9):</b> začať normálnym tokom, používať flexibilné šírky a <code>max-width</code>, nechať obsah zalamovať a breakpoint pridať tam, kde sa layout rozpadne. <b>Breakpoint vyplýva z obsahu, nie z typu zariadenia.</b> Plynulé rozmery sa robia cez <code>min()</code>, <code>max()</code> a <code>clamp()</code> (napr. <code>clamp(2rem, 5vw, 4rem)</code>). Media queries reagujú na viewport, container queries na priestor kontajnera. <b>Mobile first</b> znamená základný štýl pre malé obrazovky a rozšírenie cez <code>@media (min-width: …)</code>. Overuje sa úzka aj široká obrazovka, dlhé názvy a preklady, prázdne a chybové stavy, klávesnica a otočenie zariadenia.</p>
+<h3>CSS layout: techniky</h3>
 <ul>
-<li><b>Box model:</b> content → padding → border → margin. <code>box-sizing: border-box</code> počíta padding a border do šírky.</li>
-<li><b>display:</b> <code>block</code>, <code>inline</code>, <code>inline-block</code>, <code>none</code>, <code>flex</code>, <code>grid</code>.</li>
-<li><b>position:</b> <code>static</code> (predvolená, v toku), <code>relative</code> (posun voči vlastnej pozícii, zostáva v toku), <code>absolute</code> (voči najbližšiemu pozicovanému predkovi, mimo toku), <code>fixed</code> (voči oknu), <code>sticky</code> (správa sa ako relative, kým nedosiahne hranicu, potom ako fixed).</li>
-<li><b>Flexbox</b> slúži na rozloženie v <b>jednom</b> smere (riadok alebo stĺpec). Vlastnosti: <code>justify-content</code> (hlavná os), <code>align-items</code> (priečna os), <code>flex-wrap</code>, <code>gap</code>, <code>flex: 1</code>. Hodí sa na navbar, rad tlačidiel a centrovanie.</li>
-<li><b>Grid</b> slúži na <b>dvojrozmerný</b> layout (riadky aj stĺpce). Vlastnosti: <code>grid-template-columns: repeat(3, 1fr)</code>, <code>grid-template-areas</code>, <code>gap</code>. Hodí sa na rozloženie celej stránky a galérie kariet.</li>
-<li><b>Float</b> je historická technika (obtekanie obrázka textom). Na layout sa už nepoužíva.</li>
-<li><b>Media query:</b> <code>@media (max-width: 600px) { … }</code>. Pri mobile first sa začína mobilom a pridáva sa <code>min-width</code>.</li>
+<li><b>Normálny tok:</b> blokové prvky idú pod seba, riadkové vedľa seba. Pred CSS sa layout robil tabuľkami.</li>
+<li><b>Box model:</b> obsah → padding → border → margin. <code>box-sizing: border-box</code> započíta padding a border do šírky. Padding je na vnútro komponentu, gap na vzťah položiek a margin na výnimky a hranice sekcií.</li>
+<li><b>Float:</b> <code>float: left</code> posunie prvok doľava a obsah ho obteká. Je to historická technika.</li>
+<li><b>Position:</b> <code>static</code> (normálny tok), <code>relative</code> (posun voči pôvodnému miestu), <code>absolute</code> (voči najbližšiemu pozicionovanému predkovi, vhodné len na dekorácie, odznaky a prekrytia), <code>fixed</code> (voči oknu), <code>sticky</code> (kombinácia relative a fixed).</li>
+<li><b>Flexbox</b> pracuje v jednom rozmere. Vlastnosti: <code>flex-direction</code>, <code>flex-wrap</code>, <code>justify-content</code> (hlavná os), <code>align-items</code> (priečna os), <code>gap</code>. Položky majú <code>order</code> (0), <code>flex-grow</code> (0), <code>flex-shrink</code> (1), <code>flex-basis</code> (auto). Hodí sa na navigáciu, skupiny tlačidiel a riadky s ikonou a textom.</li>
+<li><b>Grid</b> pracuje v riadkoch aj stĺpcoch: <code>grid-template-columns: 2fr repeat(3, 1fr)</code>, <code>grid-column: 1 / 3</code>, <code>grid-template-areas</code>, <code>minmax()</code>. Responzívne karty bez breakpointov: <code>repeat(auto-fit, minmax(min(18rem, 100%), 1fr))</code>. Existuje aj subgrid. V praxi sa flexbox a grid kombinujú.</li>
+<li><b>Prístupnosť layoutu:</b> vizuálne poradie sa nesmie rozchádzať s poradím v HTML a <code>order</code> nemá opravovať zlú štruktúru. Treba skontrolovať poradie fokusu a 200 % zväčšenie textu.</li>
 </ul>
 
 <span class="tag" style="margin-top:34px">Okruh 10</span>
-<h3>HTML, CSS, JavaScript a prístupnosť</h3>
+<h3>Princípy HTML (P9)</h3>
 <ul>
-<li><b>Oddelenie zodpovedností:</b> HTML určuje <b>štruktúru a význam</b>, CSS <b>vzhľad</b>, JavaScript <b>správanie</b>. Jedna štruktúra môže mať viac štýlov a rôzne zariadenia ju interpretujú rôzne.</li>
-<li><b>HTML:</b> stromová štruktúra elementov s otváracími a zatváracími značkami a atribútmi. Princíp robustnosti: byť liberálny pri vstupe a striktný pri výstupe.</li>
-<li><b>Sémantické tagy</b> sa používajú podľa významu, nie podľa vzhľadu: <code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code>, <code>article</code>, <code>aside</code>, <code>footer</code>, <code>button</code>, <code>h1</code>–<code>h6</code>. Pomáhajú čítačkám obrazovky, SEO a strojovému spracovaniu.</li>
-<li><b>CSS:</b> selektor (tag, <code>.trieda</code>, <code>#id</code>, potomok, pseudotrieda <code>:hover</code>) a blok deklarácií. Kaskáda, špecifickosť, dedičnosť.</li>
-<li><b>JavaScript</b> (<mark>over</mark> v P9): pracuje s DOM, teda stromom elementov, ktorý sa dá meniť (<code>querySelector</code>, <code>textContent</code>, <code>classList</code>). Reaguje na udalosti (<code>addEventListener('click', …)</code>) a zabezpečuje interaktivitu a spätnú väzbu. Princíp progresívneho vylepšenia: obsah má fungovať aj bez JS. React vykresľuje UI z komponentov podľa stavu.</li>
+<li><b>Pôvod webu:</b> CERN, Tim Berners-Lee (1989 návrh, 1990 WorldWideWeb s Robertom Cailliauom). Prvá realizácia mala URL, HTML, HTTP, prehliadač, server a prvú stránku. Korene: Vannevar Bush (Memex, 1945), Ted Nelson (hypertext, 1963), Douglas Engelbart (Mother of All Demos, 1968: GUI, myš, editor, spolupráca, videokonferencia).</li>
+<li><b>HTML definuje štruktúru a význam obsahu, nie vzhľad.</b> Dôraz je na sémantike.</li>
+<li><b>Štruktúra dokumentu:</b> <code>&lt;!DOCTYPE html&gt;</code>, <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code> (metadáta), <code>&lt;body&gt;</code> (obsah).</li>
+<li><b>Štrukturálne sémantické prvky:</b> <code>article</code>, <code>section</code>, <code>nav</code>, <code>aside</code>, <code>hgroup</code>, <code>header</code>, <code>footer</code>, <code>main</code>. <code>div</code> a <code>span</code> nemajú význam.</li>
+<li><b>Výhody sémantiky (4):</b> jasná definícia štruktúry a významu, lepšia prístupnosť, rôzne výstupy pre rôzne zariadenia, lepšie strojové spracovanie.</li>
+<li><b>Formuláre:</b> <code>form</code>, <code>label</code>, <code>input</code>, <code>button</code>, <code>select</code>, <code>textarea</code>.</li>
+<li><b>Postelov zákon:</b> byť tolerantný pri prijímaní a prísny pri odosielaní (prehliadač zobrazí aj chybné HTML).</li>
 </ul>
-<p><b>Prístupnosť (accessibility, a11y)</b> znamená, že rozhranie vedia používať aj ľudia so zrakovým, sluchovým, motorickým alebo kognitívnym znevýhodnením a ľudia v zhoršených podmienkach (slnko, jedna ruka). Je dôležitá preto, že ide o rovnaký prístup, vyžaduje ju legislatíva (EAA, WCAG) a zlepšuje UX pre všetkých. WCAG má 4 princípy (POUR): vnímateľnosť, ovládateľnosť, zrozumiteľnosť, robustnosť.</p>
-<p><b>Realizácia v HTML:</b> sémantické tagy, <code>alt</code> pri obrázkoch (prázdny <code>alt=""</code> pri dekoratívnych), <code>&lt;label for&gt;</code> pri poliach formulára, správna hierarchia nadpisov, <code>lang</code> na <code>html</code>, ovládanie klávesnicou (<code>button</code> namiesto <code>div onClick</code>, viditeľný focus, logické poradie Tab), dostatočný kontrast (4,5 : 1 pre bežný text), ARIA (<code>aria-label</code>, <code>role</code>, <code>aria-live</code>) <b>len tam, kde natívny tag nestačí</b>.</p>
+<h3>Princípy CSS (P9)</h3>
+<ul>
+<li><b>Princípy:</b> oddelenie štýlu od štruktúry, CSS nie je len pre HTML a nie je len pre obrazovku. Predtým sa používali <code>&lt;font&gt;</code>, <code>&lt;center&gt;</code> a tabuľky. CSS navrhol Håkon Wium Lie (1994).</li>
+<li><b>Selektory:</b> značka (<code>h1</code>), trieda (<code>.main-title</code>), id (<code>#step-5</code>), potomok (<code>ul li</code>), priamy potomok (<code>ul &gt; li</code>), pseudotrieda (<code>li:last-child</code>), zoznam (<code>h1, h2</code>).</li>
+<li><b>Kaskáda</b> sa rozhoduje podľa (1) zdroja (prehliadač, používateľ, autor, !important), (2) <b>špecifickosti</b> (počet ID, potom tried, potom typov prvkov) a (3) <b>poradia</b> v kóde (neskoršie vyhráva). Inline štýl má prednosť.</li>
+<li><b>Dedičnosť:</b> <code>font-family</code> sa dedí, <code>width</code> nie.</li>
+<li><b>Modularita a BEM:</b> blok (<code>site-search</code>), element (<code>site-search__button</code>), modifikátor (<code>site-search--full</code>). Rieši problém, že štýly jedného prvku ovplyvňujú iné. Extrémne použitie mixov je Atomic CSS (Tailwind).</li>
+<li><b>Preprocesory a rámce:</b> Sass/SCSS (premenné, vnáranie, mixiny), PostCSS (Autoprefixer), Bootstrap, Bulma.</li>
+<li><b>JavaScript</b> dopĺňa správanie: mení DOM, reaguje na udalosti a dáva spätnú väzbu. Nemá nahrádzať štandardnú funkcionalitu prehliadača. V Reacte sa UI skladá z komponentov.</li>
+</ul>
+<h3>Prístupnosť (P9 CSS, P4)</h3>
+<p>Prístupnosť cieli na ľudí so zrakovými, sluchovými, pohybovými a kognitívnymi obmedzeniami. Pokrýva aj ovládanie klávesnicou a inými spôsobmi, rôzne zariadenia a strojové spracovanie (SEO). Štandardom je W3C WCAG s princípmi vnímateľnosť, ovládateľnosť, zrozumiteľnosť a robustnosť. <b>Treba ju riešiť od začiatku.</b></p>
+<p><b>Realizácia v HTML:</b></p>
+<ul>
+<li><b>Sémantické HTML:</b> <code>&lt;button&gt;Play video&lt;/button&gt;</code> namiesto <code>&lt;div&gt;Play video&lt;/div&gt;</code>, pretože má správnu rolu aj podporu klávesnice.</li>
+<li><b>Ovládanie klávesnicou:</b> <code>tabindex</code>, udalosti v JS, viditeľný fokus.</li>
+<li><b>Textové popisy:</b> <code>&lt;label&gt;</code> pre polia, zmysluplný text odkazu (nie „kliknite sem“), <code>alt</code> pri obrázkoch.</li>
+<li><b>Dostatočný kontrast</b> farieb.</li>
+<li><b>WAI-ARIA</b> dopĺňa metadáta tam, kde HTML nestačí: role (<code>role="search"</code>), vlastnosti (<code>aria-required="true"</code>), stavy (<code>aria-disabled="true"</code>).</li>
+<li>CSS a JS nemajú nahrádzať štandardnú funkcionalitu prehliadača a majú podporovať rôzne spôsoby zobrazenia a ovládania.</li>
+</ul>
 
 <span class="tag" style="margin-top:34px">Okruh 11</span>
 <h3>Komponenty, dizajnový jazyk a dizajnový systém</h3>
-<p><b>Komponent</b> je samostatný, znovupoužiteľný stavebný blok UI s jasne definovaným účelom, vzhľadom a správaním. Dá sa skladať do väčších celkov.</p>
-<div class="scroll"><table class="stack"><thead><tr><th></th><th>Grafický komponent</th><th>Softvérový komponent</th></tr></thead><tbody>
-<tr><td>Čo to je</td><td>vizuálna reprezentácia prvku bez logiky</td><td>kód s logikou, stavom a správaním</td></tr>
-<tr><td>Kde</td><td>Figma: hlavný komponent a inštancie</td><td>React: funkcia, ktorá vracia JSX</td></tr>
-<tr><td>Prispôsobenie</td><td>varianty a vlastnosti (properties)</td><td>props a state</td></tr>
-<tr><td>Zmena</td><td>zmena hlavného komponentu sa prenesie do inštancií</td><td>zmena kódu komponentu sa prenesie všade, kde sa používa</td></tr>
+<p><b>Komponent</b> je samostatný, znovupoužiteľný stavebný blok UI s vlastným vzhľadom a správaním, ktorý sa dá skladať do väčších celkov. Podľa C6 komponenty simulujú objektové programovanie: rodičovský (hlavný) komponent a jeho inštancie.</p>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>Grafický komponent (Figma)</th><th>Softvérový komponent (React)</th></tr></thead><tbody>
+<tr><td>Čo to je</td><td>vizuálna reprezentácia prvku bez funkčnej logiky</td><td>kód (funkcia, ktorá vracia JSX) s logikou a stavom</td></tr>
+<tr><td>Znovupoužitie</td><td>hlavný komponent a inštancie</td><td>import a použitie komponentu</td></tr>
+<tr><td>Prispôsobenie</td><td>varianty a vlastnosti (properties), interaktívne varianty</td><td>props a state</td></tr>
+<tr><td>Štýly</td><td>štýly a premenné vo Figme</td><td>CSS premenné a vlastný CSS súbor komponentu</td></tr>
 </tbody></table></div>
 <ul>
-<li><b>Dizajnový jazyk</b> je súbor pravidiel a princípov, ako produkt komunikuje s používateľom: vizuálny štýl, vzory interakcií a filozofia. Zaručuje konzistentnosť a rozpoznateľnosť naprieč produktmi (Material Design, Apple HIG, Fluent).</li>
-<li><b>Dizajnový systém</b> je konkrétna <b>realizácia</b> dizajnového jazyka: knižnica štýlov (farby, typografia, medzery, tokeny), knižnica komponentov vo Figme aj v kóde, layouty a dokumentácia. Celý tím vďaka nemu používa rovnaké pravidlá a pomenovania.</li>
+<li><b>Dizajnový jazyk</b> je spôsob, akým rozhranie komunikuje s používateľom: vizuálne prvky, vzory interakcií a princípy. Má pravidlá ako každý jazyk a zabezpečuje konzistentnosť a rozpoznateľnosť.</li>
+<li><b>Dizajnový systém</b> je realizácia dizajnového jazyka pre konkrétny produkt: znovupoužiteľné komponenty a štýly vo Figme aj v implementácii. Príklady: iOS (Human Interface Guidelines), Material, Fluent UI, IBM Carbon. Na cvičení bol povinný Simple Design System.</li>
 </ul>
-<p><b>Pravidlá tvorby a organizácie komponentov:</b></p>
+<p><b>Pravidlá tvorby a organizácie komponentov (C6, C9):</b></p>
 <ol>
-<li><b>Atomic Design</b> (Brad Frost): atómy → molekuly → organizmy → šablóny → stránky.</li>
-<li><b>Jedna zodpovednosť:</b> komponent robí jednu vec a je malý.</li>
-<li><b>DRY a znovupoužiteľnosť:</b> nekopírovať, ale použiť inštanciu alebo komponent.</li>
-<li><b>Varianty a vlastnosti namiesto kópií:</b> jeden Button s variantmi primary, secondary a disabled namiesto troch komponentov.</li>
-<li><b>Pomenovanie:</b> logické a konzistentné, vo Figme s lomítkami (<code>Button/Primary/Large</code>), v kóde PascalCase.</li>
-<li><b>Jeden zdroj pravdy:</b> Figma a kód sú zosynchronizované a používajú rovnaké tokeny.</li>
-<li><b>Hierarchia:</b> základné komponenty a z nich zložené komponenty, centralizovaná knižnica.</li>
-<li>Pri React komponentoch: props idú dole, udalosti hore, stav je čo najnižšie a komponent je bezstavový, kde sa dá.</li>
+<li>Komponentový prístup od začiatku. Opakujúce sa prvky sú komponenty a ich použitia inštancie.</li>
+<li>Nevytvárať duplicitné komponenty a maximálne využiť dizajnový systém.</li>
+<li>Stavy kombinovať do variantov (<code>Create component</code>, varianty). Interaktívne varianty znižujú počet obrazoviek.</li>
+<li>Dodržiavať preddefinované farby, štýly a fonty a meniť ich globálne. Štýly vo Figme sa mapujú na CSS premenné.</li>
+<li>Rovnaké názvy a hierarchia elementov, komponentov a obrazoviek v prototype aj v kóde. Konzistentné doménové názvy.</li>
+<li>Vo Figme samostatná stránka Design System, rozloženie cez Frame a Auto layout.</li>
+<li>V Reacte opakujúce sa časti do <code>src/components</code>, obrazovky do <code>src/pages</code>, každý komponent s vlastným CSS. Odstrániť nepoužité súbory, duplicity a náhodné štýly.</li>
+<li>Pre CSS modularitu BEM (blok, element, modifikátor).</li>
 </ol>
 
-<h3>Praktická príprava na projekte</h3>
-<p>Rob v samostatnej git vetve. Každú úlohu si odmeraj, na skúške nebude čas hľadať.</p>
+<h3>Praktická príprava na projekte (podľa C9)</h3>
+<p>Prax má na skúške 30 bodov a bude na tvojom React a Figma projekte. Precvič si v samostatnej git vetve to, čo C9 vyžadovala, a každú úlohu si odmeraj.</p>
 <ul class="todo" data-day="4">
-<li><label><input type="checkbox" id="d4-p1"><span>Projekt sa spustí od nuly: <code>npm install</code> a <code>npm run dev</code> bez chýb</span></label></li>
-<li><label><input type="checkbox" id="d4-p2"><span>Viem za 2 minúty ukázať, kde je ktorý komponent a ako sa štýluje</span></label></li>
-<li><label><input type="checkbox" id="d4-p3"><span>Pridal som nový komponent podľa Figmy s props a variantmi (napr. Button primary, secondary, disabled)</span></label></li>
-<li><label><input type="checkbox" id="d4-p4"><span>Prepol som rozloženie jednej časti z flexboxu na grid alebo naopak</span></label></li>
-<li><label><input type="checkbox" id="d4-p5"><span>Pridal som media query, ktorá na mobile zoradí obsah do stĺpca</span></label></li>
-<li><label><input type="checkbox" id="d4-p6"><span>Opravil som prístupnosť: <code>div onClick</code> → <code>button</code>, <code>alt</code>, <code>label</code>, viditeľný focus</span></label></li>
-<li><label><input type="checkbox" id="d4-p7"><span>Zladil som farby a medzery v kóde s Figmou (CSS premenné alebo tokeny)</span></label></li>
+<li><label><input type="checkbox" id="d4-p1"><span>Projekt sa spustí od nuly: <code>npm install</code> a <code>npm run dev</code> (alebo podľa <code>package.json</code>)</span></label></li>
+<li><label><input type="checkbox" id="d4-p2"><span>Viem za 2 minúty ukázať <code>src/components</code>, <code>src/pages</code>, hlavný komponent a globálne štýly</span></label></li>
+<li><label><input type="checkbox" id="d4-p3"><span>Pridal som nový komponent s vlastným CSS a props (varianty ako vo Figme)</span></label></li>
+<li><label><input type="checkbox" id="d4-p4"><span>Responzivita: <code>flex-wrap</code> s <code>gap: 1rem</code> a pod ~680 px prepnutie do stĺpca, alebo grid s <code>auto-fit</code></span></label></li>
+<li><label><input type="checkbox" id="d4-p5"><span>Skontroloval som navigáciu, zalamovanie, poradie obsahu, čitateľnosť, veľkosť ovládačov a prekrytia na úzkej obrazovke</span></label></li>
+<li><label><input type="checkbox" id="d4-p6"><span>Prístupnosť: sémantické elementy, klávesnica a viditeľný fokus, labely, alt, kontrast, zrozumiteľné chybové hlásenia</span></label></li>
+<li><label><input type="checkbox" id="d4-p7"><span>Prešiel som oba scenáre bez myši a zladil farby a medzery s Figmou cez CSS premenné</span></label></li>
 </ul>
 
 <div class="qhead"><h3>Otázky na precvičenie</h3><button type="button" data-toggle="q4">Rozbaliť všetky</button></div>
 <div id="q4">
-<details class="q"><summary>Čo je vizuálna hierarchia a čím ju vytvoríš?</summary><div><p>Je to poradie, v ktorom oko číta obsah. Vytvára ju veľkosť, hrúbka, farba a kontrast, umiestnenie a biely priestor.</p></div></details>
-<details class="q"><summary>Vysvetli pravidlo vnútorné ≤ vonkajšie.</summary><div><p>Medzera vo vnútri skupiny musí byť menšia ako medzera medzi skupinami, inak oko zle zoskupí obsah. Napríklad nadpis má byť bližšie k svojmu odseku.</p></div></details>
-<details class="q"><summary>Aký je rozdiel medzi mobilnou použiteľnosťou a responzívnym dizajnom?</summary><div><p>Mobilná použiteľnosť rieši kontext a ergonómiu: dotyk, malý displej, pohyb, veľkosť cieľov. Responzívny dizajn je technika, ktorou sa jeden web prispôsobí šírke obrazovky (media queries, relatívne jednotky, fluid grid).</p></div></details>
-<details class="q"><summary>Kedy použiješ flexbox a kedy grid?</summary><div><p>Flexbox na rozloženie v jednom smere (navbar, rad tlačidiel, centrovanie). Grid na dvojrozmerný layout (celá stránka, galéria kariet).</p></div></details>
-<details class="q"><summary>Vysvetli position: relative, absolute, fixed a sticky.</summary><div><p>Relative: posun voči vlastnej pozícii, prvok zostáva v toku. Absolute: voči najbližšiemu pozicovanému predkovi, prvok je mimo toku. Fixed: voči oknu. Sticky: relative, kým nedosiahne hranicu, potom fixed.</p></div></details>
-<details class="q"><summary>Prečo oddeľujeme HTML, CSS a JS?</summary><div><p>HTML je štruktúra a význam, CSS vzhľad a JS správanie. Jedna štruktúra môže mať viac štýlov, kód sa ľahšie udržiava a obsah je prístupný a strojovo spracovateľný.</p></div></details>
-<details class="q"><summary>Vymenuj 5 sémantických tagov a prečo sú dôležité.</summary><div><p>header, nav, main, article, footer (aj section, aside, button). Pomáhajú čítačkám obrazovky, SEO a strojovému spracovaniu.</p></div></details>
-<details class="q"><summary>Ako zabezpečíš prístupnosť v HTML? Aspoň 5 vecí.</summary><div><p>Sémantické tagy, alt texty, label pri poliach, hierarchia nadpisov, ovládanie klávesnicou a viditeľný focus, kontrast, ARIA len keď treba, atribút lang.</p></div></details>
-<details class="q"><summary>Čo je zlé na &lt;div onClick&gt; ako tlačidle?</summary><div><p>Nedá sa naň dostať klávesnicou, nereaguje na Enter a medzerník a čítačka ho neoznámi ako tlačidlo. Správne riešenie je &lt;button&gt;.</p></div></details>
-<details class="q"><summary>Rozdiel medzi grafickým a softvérovým komponentom?</summary><div><p>Grafický komponent je vizuálna reprezentácia bez logiky (Figma: hlavný komponent, inštancie, varianty). Softvérový komponent je kód s logikou a stavom (React s props a state).</p></div></details>
-<details class="q"><summary>Rozdiel medzi dizajnovým jazykom a dizajnovým systémom?</summary><div><p>Dizajnový jazyk sú pravidlá a filozofia, ako produkt komunikuje. Dizajnový systém je jeho konkrétna realizácia: knižnica štýlov, tokenov a komponentov vo Figme aj v kóde s dokumentáciou.</p></div></details>
-<details class="q"><summary>Vymenuj aspoň 4 pravidlá tvorby a organizácie komponentov.</summary><div><p>Atomic Design, jedna zodpovednosť, DRY, varianty a vlastnosti namiesto kópií, konzistentné pomenovanie s lomítkami, jeden zdroj pravdy medzi Figmou a kódom.</p></div></details>
+<details class="q"><summary>Čo určuje layout a čo treba vedieť skôr, než ho začneš kresliť?</summary><div><p>Polohu, veľkosť, súvislosti, poradie čítania a správanie pri zmene obsahu alebo obrazovky. Najprv treba vedieť hlavný cieľ, poradie informácií, skupiny, primárnu a sekundárne akcie a premenlivý obsah.</p></div></details>
+<details class="q"><summary>Čím sa vytvára vizuálna hierarchia a na aké otázky má odpovedať obrazovka?</summary><div><p>Veľkosťou, kontrastom, polohou, priestorom a opakovaním. Otázky: Kde som? Čo je najdôležitejšie? Čo môžem urobiť? Čo sa stane potom?</p></div></details>
+<details class="q"><summary>Vymenuj Gestalt princípy z prednášky.</summary><div><p>Blízkosť, podobnosť, spoločná oblasť, kontinuita, figúra a pozadie.</p></div></details>
+<details class="q"><summary>Vysvetli pravidlo vnútorného a vonkajšieho priestoru.</summary><div><p>Vnútorný priestor musí byť menší alebo rovný vonkajšiemu. Prvky skupiny sú bližšie k sebe ako skupiny navzájom.</p></div></details>
+<details class="q"><summary>Čo sú kotvové objekty a kde je vizuálny stred?</summary><div><p>Výrazné prvky umiestnené v stabilných častiach kompozície a primárna akcia na predvídateľnom mieste. Vizuálny stred je mierne nad geometrickým.</p></div></details>
+<details class="q"><summary>Odkiaľ má vychádzať breakpoint?</summary><div><p>Z obsahu, teda z miesta, kde sa layout rozpadne, nie z typu zariadenia.</p></div></details>
+<details class="q"><summary>Aké odporúčania platia pre malé zariadenia?</summary><div><p>Skryť menej dôležité prvky, rozdeliť obsah do krokov, umožniť minimalizovanie prvkov, prispôsobiť sa platforme. Dotyk nemá kurzor ani hover.</p></div></details>
+<details class="q"><summary>Kedy flexbox a kedy grid?</summary><div><p>Flexbox pre jeden rozmer (navigácia, skupina tlačidiel, ikona s textom). Grid pre riadky aj stĺpce súčasne (layout stránky, mriežka kariet). V praxi sa kombinujú.</p></div></details>
+<details class="q"><summary>Vysvetli position static, relative, absolute, fixed a sticky.</summary><div><p>Static je normálny tok. Relative je posun voči pôvodnému miestu. Absolute sa riadi najbližším pozicionovaným predkom a hodí sa len na dekorácie a prekrytia. Fixed sa riadi oknom. Sticky je kombinácia relative a fixed.</p></div></details>
+<details class="q"><summary>Prečo sa nemá používať order na opravu poradia?</summary><div><p>Vizuálne poradie by sa rozišlo s poradím v HTML, takže čítačky a fokus klávesnice by išli v inom poradí, než aké vidí používateľ.</p></div></details>
+<details class="q"><summary>Aké sú hlavné princípy HTML a výhody sémantiky?</summary><div><p>HTML definuje štruktúru a význam, nie vzhľad, s dôrazom na sémantiku. Výhody: jasná štruktúra, prístupnosť, rôzne výstupy, strojové spracovanie.</p></div></details>
+<details class="q"><summary>Ako funguje kaskáda v CSS?</summary><div><p>Rozhoduje zdroj (prehliadač, používateľ, autor, !important), potom špecifickosť (ID, triedy, typy) a nakoniec poradie v kóde. Inline štýl má prednosť.</p></div></details>
+<details class="q"><summary>Čo je BEM? Daj príklad.</summary><div><p>Block, Element, Modifier: <code>site-search</code>, <code>site-search__button</code>, <code>site-search--full</code>. Zabraňuje tomu, aby štýly jedného prvku ovplyvnili iný.</p></div></details>
+<details class="q"><summary>Ako zabezpečíš prístupnosť v HTML?</summary><div><p>Sémantické HTML, klávesnica (tabindex, fokus), label, zmysluplné texty odkazov, alt, kontrast, ARIA (role, vlastnosti, stavy) tam, kde HTML nestačí.</p></div></details>
+<details class="q"><summary>Čo je zlé na &lt;div onClick&gt; ako tlačidle?</summary><div><p>Nemá rolu tlačidla a nedá sa ovládať klávesnicou. &lt;button&gt; má rolu aj podporu klávesnice.</p></div></details>
+<details class="q"><summary>Aký je rozdiel medzi grafickým a softvérovým komponentom?</summary><div><p>Grafický je vizuálna reprezentácia bez logiky (Figma: hlavný komponent, inštancie, varianty). Softvérový je kód s logikou a stavom (React: props, state).</p></div></details>
+<details class="q"><summary>Aký je rozdiel medzi dizajnovým jazykom a dizajnovým systémom? Daj príklady.</summary><div><p>Jazyk je spôsob komunikácie rozhrania (vizuálne prvky, vzory interakcií, princípy). Systém je jeho realizácia pre produkt v podobe komponentov a štýlov. Príklady: Material, iOS HIG, Fluent UI, IBM, Simple Design System.</p></div></details>
+<details class="q"><summary>Vymenuj aspoň 5 pravidiel organizácie komponentov.</summary><div><p>Komponentovo od začiatku, žiadne duplicity, varianty pre stavy, globálne štýly mapované na CSS premenné, rovnaké názvy vo Figme a v kóde, src/components a src/pages, vlastné CSS ku komponentu, BEM.</p></div></details>
 </div>
 
 <h3>Samotest na večer</h3>
@@ -565,34 +682,38 @@ details.q div p{margin:0 0 6px}
 <!-- ======================= DEŇ 5 ======================= -->
 <section class="band dayhead" id="den-5"><div class="wrap">
 <h2>Deň 5: Unix, príkazový riadok a generálka</h2>
-<div class="meta"><span><b>Okruh</b> 12</span><span><b>Zdroj</b> P8</span><span><b>Čas</b> 1 h okruh + 2–3 h generálka</span></div>
+<div class="meta"><span><b>Okruh</b> 12</span><span><b>Slajdy</b> <a href="https://kurzy.kpi.fei.tuke.sk/ux/slides-2025/08-unix.html">P8</a></span><span><b>Čas</b> 1 h okruh + 2–3 h generálka</span></div>
 </div></section>
 <section class="band okruh"><div class="wrap">
 <span class="tag">Okruh 12</span>
-<h3>Používateľské rozhrania Unixu</h3>
+<h3>Unix a jeho rozhrania (P8)</h3>
 <ul>
-<li><b>Typy rozhraní:</b> príkazový riadok (shell: sh, bash, zsh), textové celoobrazovkové rozhrania (TUI: vim, top, mc) a grafické (X11/Wayland so správcom okien alebo desktopom).</li>
-<li><b>Unixová filozofia:</b> program robí jednu vec dobre, programy sa skladajú cez rúry (<code>|</code>), text je univerzálne rozhranie a výstup jedného programu je vstupom ďalšieho.</li>
-<li><b>Výhody CLI:</b> rýchlosť pre expertov, skriptovanie a automatizácia, skladanie, nízke nároky, práca na diaľku cez SSH. <b>Nevýhody:</b> zlá naučiteľnosť, spomínanie namiesto rozpoznávania (príkazy treba poznať), slabá viditeľnosť možností.</li>
+<li><b>Unixové systémy:</b> Solaris, HP-UX, AIX, rodina BSD, macOS a iOS, GNU/Linux, Android. Majú grafické prostredie (napr. GNOME) aj príkazový riadok.</li>
+<li><b>GUI vs CLI na príklade z prednášky:</b> program pre MS-DOS sa interaktívne pýta na koeficienty a, b, c kvadratickej rovnice. Unixový program ich dostane ako argumenty jedného príkazu a hneď vypíše výsledok, takže sa dá použiť v skripte.</li>
+<li><b>História:</b> Unix vznikol v roku 1969 v Bell Labs (AT&amp;T). Autori sú Ken Thompson a Dennis Ritchie a bežal na PDP-7. Ovládal sa cez terminály (teletyp ASR33, ADM-3A).</li>
+<li><b>Vlastnosti:</b> zdieľanie času, hierarchický súborový systém, „všetko je súbor“, presmerovanie vstupu a výstupu a prepájanie programov do reťazcov (rúry).</li>
+<li><b>Filozofia Unixu (Doug McIlroy):</b> program robí jednu vec a robí ju dobre, programy spolupracujú a textové toky sú univerzálne rozhranie.</li>
+<li><b>Sila príkazového riadku:</b> kompozícia programov (napr. zoradiť balíky podľa veľkosti jedným reťazcom), efektívne a bohaté vyjadrovanie, automatizácia skriptami, CI a nasadzovanie.</li>
+<li><b>Vim ako jazyk úprav:</b> ed (1969) → ex (1976) → vi (1979) → vim (1991). Príkazy sa skladajú z operácie a objektu: <code>dw</code> zmaže slovo, <code>3dw</code> tri slová, <code>daw</code> celé slovo aj s medzerou.</li>
+<li><b>Internalizácia a externalizácia:</b> GUI dáva vedomosti „vo svete“ (externalizuje, dobré pre začiatočníkov), CLI ich vyžaduje „v hlave“ (internalizuje, rýchle pre expertov). Ide o prechod od začiatočníka k expertovi („tricycles vs training wheels“).</li>
 </ul>
-<h3>Pravidlá pre návrh CLI</h3>
-<p><mark>over</mark> v P8, ktoré pravidlá uvádza prednáška. Toto sú bežne uvádzané zásady:</p>
+<h3>Zásady návrhu CLI</h3>
+<p>Prednáška odkazuje na GNU Coding Standards, „Hints for writing Unix tools“ a „12 Factor CLI Apps“ (ten má podľa prednášky sporné body). Z nich vyplývajú tieto zásady:</p>
 <ol>
-<li><b>Nápoveda:</b> <code>-h</code> a <code>--help</code> s popisom a príkladmi, manuálová stránka, verzia cez <code>--version</code>.</li>
-<li><b>Konzistentné argumenty:</b> krátke (<code>-v</code>) aj dlhé (<code>--verbose</code>) prepínače, štandardné názvy (<code>-f</code> force, <code>-o</code> output, <code>-q</code> quiet).</li>
-<li><b>Ticho pri úspechu:</b> bez zbytočného výstupu, podrobnosti až s <code>--verbose</code>.</li>
-<li><b>stdout vs stderr:</b> výsledok ide na stdout, chyby a hlásenia na stderr, aby fungovali rúry.</li>
-<li><b>Exit kód:</b> 0 znamená úspech, nenulový kód chybu. Na tom stavajú skripty.</li>
-<li><b>Zrozumiteľné chyby:</b> čo sa stalo, prečo a ako to opraviť, prípadne návrh pri preklepe („did you mean…“).</li>
-<li><b>Bezpečnosť:</b> potvrdenie deštruktívnych akcií, <code>--force</code> a <code>--dry-run</code>.</li>
-<li><b>Skladateľnosť:</b> čítanie zo stdin, strojovo čitateľný výstup (<code>--json</code>), farby len v termináli (rešpektovať <code>NO_COLOR</code>).</li>
-<li><b>Spätná väzba pri dlhých operáciách:</b> progress bar alebo spinner.</li>
+<li><b>Dokumentácia:</b> prepínač <code>--help</code> a manuálová stránka (<code>man</code>), príklad <code>rsync</code>. Podľa GNU aj <code>--version</code>.</li>
+<li><b>Postelov zákon:</b> byť tolerantný pri prijímaní vstupu a prísny pri výstupe.</li>
+<li><b>Skladateľnosť:</b> čítať zo stdin a písať na stdout, výstup má byť čitateľný pre ďalší program. Chyby idú na stderr, exit kód 0 znamená úspech.</li>
+<li><b>Ticho pri úspechu</b> a podrobnosti až na požiadanie.</li>
+<li><b>Konzistentné prepínače:</b> krátke (<code>-v</code>) aj dlhé (<code>--verbose</code>) a štandardné významy.</li>
+<li><b>Oddelenie enginu od rozhrania:</b> dvojice Configurator/Actor, Spooler/Daemon, Driver/Engine, Client/Server. Jedno jadro tak môže mať CLI aj GUI.</li>
+<li><b>Jazyk ako rozhranie:</b> doménovo špecifické jazyky ako regulárne výrazy v grep, sed, awk a SQL.</li>
 </ol>
-<p>Prepojenie s heuristikami: viditeľnosť stavu (progress), prevencia chýb (potvrdenie, dry-run), pomoc pri chybách (zrozumiteľné hlásenia), pomoc a dokumentácia (--help, man), flexibilita (aliasy, skratky).</p>
+<p><b>Vzory rozhraní príkazového riadku</b> (E. S. Raymond, The Art of Unix Programming, kap. 11.6): <b>filter</b> (stdin → stdout, napr. grep, sort), <b>cantrip</b> (bez vstupu a výstupu, len akcia, napr. clear), <b>source</b> (len produkuje výstup, napr. ls), <b>sink</b> (len konzumuje vstup, napr. lpr), <b>compiler</b> (súbor → súbor, napr. gcc), <b>ed</b> (interaktívny riadkový jazyk), <b>roguelike</b> (celoobrazovkové ovládanie klávesmi, napr. vi), <b>oddelenie enginu a rozhrania</b>, <b>CLI server</b> a <b>rozhranie založené na jazyku</b>.</p>
+<p><b>Príkazový riadok dnes:</b> nástroje pre vývojárov, paletové rozhrania príkazov (Ctrl+Shift+P), chatboty a jazykové modely. <b>Záver prednášky:</b> Unix nie je totožný s príkazovým riadkom. Jeho silou je kombinácia jednoduchých operácií a jazyka, ktorým sa spájajú. Náročné úlohy potrebujú rozhrania navrhnuté priamo pre ne (Jon Udell).</p>
 
 <h3>Generálka</h3>
 <ul class="todo" data-day="5">
-<li><label><input type="checkbox" id="d5-t1"><span>Prečítané slajdy P8</span></label></li>
+<li><label><input type="checkbox" id="d5-t1"><span>Prešiel som slajdy P8</span></label></li>
 <li><label><input type="checkbox" id="d5-t2"><span>Skúška nanečisto: napísal som Claudovi „skúška nanečisto“ a test som dokončil</span></label></li>
 <li><label><input type="checkbox" id="d5-t3"><span>Okruhy, v ktorých som mal pod 70 %, som si prešiel znova</span></label></li>
 <li><label><input type="checkbox" id="d5-t4"><span>Za 30 minút som zopakoval na projekte najhoršiu úlohu z dňa 4</span></label></li>
@@ -601,13 +722,16 @@ details.q div p{margin:0 0 6px}
 
 <div class="qhead"><h3>Otázky na precvičenie</h3><button type="button" data-toggle="q5">Rozbaliť všetky</button></div>
 <div id="q5">
-<details class="q"><summary>Aké typy používateľských rozhraní má Unix?</summary><div><p>Príkazový riadok (shell), textové celoobrazovkové rozhrania (TUI) a grafické (X11/Wayland).</p></div></details>
-<details class="q"><summary>Vysvetli unixovú filozofiu.</summary><div><p>Program robí jednu vec dobre, programy sa skladajú cez rúry a text je univerzálne rozhranie.</p></div></details>
-<details class="q"><summary>Výhody a nevýhody CLI z pohľadu použiteľnosti?</summary><div><p>Výhody: efektivita pre expertov, automatizácia, skladanie. Nevýhody: zlá naučiteľnosť, nutnosť pamätať si príkazy, nízka viditeľnosť možností.</p></div></details>
-<details class="q"><summary>Prečo majú chyby ísť na stderr a nie na stdout?</summary><div><p>Aby pri presmerovaní alebo rúre (<code>prog | grep</code>, <code>&gt; subor</code>) chybové hlášky neznečistili dáta a používateľ ich stále videl.</p></div></details>
-<details class="q"><summary>Čo znamená exit kód 0 a prečo je dôležitý?</summary><div><p>0 znamená úspech a nenulový kód chybu. Skripty a operátory <code>&amp;&amp;</code> a <code>||</code> sa podľa neho rozhodujú.</p></div></details>
-<details class="q"><summary>Vymenuj aspoň 5 pravidiel pre dobrý CLI.</summary><div><p>--help s príkladmi, krátke aj dlhé prepínače, ticho pri úspechu, stdout vs stderr, exit kódy, zrozumiteľné chyby s riešením, potvrdenie deštruktívnych akcií a --dry-run, --json výstup.</p></div></details>
-<details class="q"><summary>Ktoré Nielsenove heuristiky sa dajú uplatniť aj v CLI? Daj príklad.</summary><div><p>Prevencia chýb (potvrdenie pred <code>rm -r</code>), pomoc pri chybách (návrh pri preklepe), pomoc a dokumentácia (--help), viditeľnosť stavu (progress bar), flexibilita (aliasy).</p></div></details>
+<details class="q"><summary>Kedy, kde a kto vytvoril Unix a aké má charakteristické vlastnosti?</summary><div><p>V roku 1969 v Bell Labs ho vytvorili Ken Thompson a Dennis Ritchie. Vlastnosti: zdieľanie času, hierarchický súborový systém, všetko je súbor, presmerovanie a rúry.</p></div></details>
+<details class="q"><summary>Formuluj filozofiu Unixu podľa McIlroya.</summary><div><p>Program robí jednu vec a robí ju dobre, programy spolupracujú a textové toky sú univerzálne rozhranie.</p></div></details>
+<details class="q"><summary>Prečo je unixový program, ktorý berie argumenty, lepší ako interaktívny program pre MS-DOS?</summary><div><p>Dá sa skladať s inými programami, automatizovať v skriptoch a spustiť jedným príkazom bez dialógu.</p></div></details>
+<details class="q"><summary>Čo je Postelov zákon?</summary><div><p>Byť tolerantný pri prijímaní dát a prísny pri ich odosielaní.</p></div></details>
+<details class="q"><summary>Vysvetli oddelenie enginu a rozhrania a daj príklady dvojíc.</summary><div><p>Jadro, ktoré robí prácu, je oddelené od rozhrania, takže jedno jadro môže mať viac rozhraní. Dvojice: Configurator/Actor, Spooler/Daemon, Driver/Engine, Client/Server.</p></div></details>
+<details class="q"><summary>Vymenuj aspoň 5 Raymondových vzorov CLI rozhraní.</summary><div><p>Filter, cantrip, source, sink, compiler, ed, roguelike, oddelenie enginu a rozhrania, CLI server, rozhranie založené na jazyku.</p></div></details>
+<details class="q"><summary>Čo znamená jazyk ako rozhranie? Daj príklad.</summary><div><p>Rozhranie je doménovo špecifický jazyk, ktorým sa skladajú operácie: regulárne výrazy v grep, sed, awk, SQL, alebo vim (<code>3dw</code>, <code>daw</code>).</p></div></details>
+<details class="q"><summary>Aký je rozdiel medzi internalizáciou a externalizáciou vedomostí v rozhraní?</summary><div><p>GUI externalizuje (vedomosti sú vo svete, vhodné pre nováčikov). CLI internalizuje (vedomosti sú v hlave, rýchle pre expertov).</p></div></details>
+<details class="q"><summary>Vymenuj aspoň 5 zásad návrhu CLI.</summary><div><p>--help a man, --version, Postelov zákon, stdin a stdout, chyby na stderr, exit kód 0, ticho pri úspechu, konzistentné krátke aj dlhé prepínače, oddelenie enginu a rozhrania.</p></div></details>
+<details class="q"><summary>Ktoré Normanove alebo Nielsenove princípy platia aj v CLI?</summary><div><p>Pomoc a dokumentácia (--help, man), prevencia chýb (potvrdenie, dry-run), spätná väzba a viditeľnosť stavu (progress), flexibilita (aliasy, skratky), konzistentnosť prepínačov.</p></div></details>
 </div>
 </div></section>
 
@@ -619,24 +743,28 @@ details.q div p{margin:0 0 6px}
 .card h4{margin:0 0 8px;font-size:16px;color:var(--y)}
 .card p,.card li{font-size:15px;margin:0;color:color-mix(in srgb,var(--bg) 85%,transparent)}
 .card ol,.card ul{padding-left:18px;margin:0}
-@media(max-width:860px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band cheat" id="tahak"><div class="wrap">
 <h2>Ťahák: zoznamy, ktoré musíš vedieť naspamäť</h2>
 <div class="grid">
-<div class="card"><h4>Norman (7)</h4><p>viditeľnosť, spätná väzba, obmedzenia, mapovanie, konzistencia, affordance, signifiers</p></div>
-<div class="card"><h4>7 fáz akcie</h4><p>cieľ → plán → špecifikácia → vykonanie | vnímanie → interpretácia → porovnanie. Priepasť vykonávania: „ako?“, priepasť vyhodnocovania: „podarilo sa?“</p></div>
-<div class="card"><h4>Ľudský procesor a zákony</h4><p>percepčný ~100 ms, kognitívny ~70, motorický ~70, pamäť 7 ± 2. Fitts: veľké a blízke = rýchle. Hick: viac možností = pomalšie.</p></div>
-<div class="card"><h4>4 modely</h4><p>mentálny (používateľ), konceptuálny UI (dizajnér), konceptuálny systému (programátor), interakcie (priebeh dialógu)</p></div>
-<div class="card"><h4>UCD a design thinking</h4><p>kontext → požiadavky → návrh → hodnotenie → iterácia. Empatia → definícia → nápady → prototyp → test.</p></div>
-<div class="card"><h4>Použiteľnosť (Nielsen 5)</h4><p>naučiteľnosť, efektivita, zapamätateľnosť, chyby, spokojnosť</p></div>
-<div class="card"><h4>10 heuristík</h4><ol><li>viditeľnosť stavu</li><li>zhoda so svetom</li><li>kontrola a sloboda</li><li>konzistentnosť</li><li>prevencia chýb</li><li>rozpoznanie</li><li>flexibilita</li><li>minimalizmus</li><li>pomoc pri chybách</li><li>dokumentácia</li></ol></div>
-<div class="card"><h4>Hodnotenie</h4><p>Inšpekčné (experti): heuristická evaluácia, kognitívny prechod, guidelines. Testovacie (používatelia): lab, terén, remote, A/B.</p></div>
-<div class="card"><h4>SUS a počty</h4><p>nepárne x−1, párne 5−x, súčet × 2,5, priemer 68. Kvalitatívny test 5, kvantitatívny 20+, card sorting 15, eye tracking 39, heuristiky 3–5 expertov.</p></div>
-<div class="card"><h4>Prototypy</h4><p>fyzický, digitálny, kódový. Low-fi = štruktúra a tok, high-fi = detaily. Horizontálny a vertikálny. Wireframe = kostra, UXWF = tok obrazoviek.</p></div>
-<div class="card"><h4>Web</h4><p>HTML štruktúra, CSS vzhľad, JS správanie. Flex 1D, grid 2D. position: static, relative, absolute, fixed, sticky. A11y: sémantika, alt, label, klávesnica, kontrast, ARIA.</p></div>
-<div class="card"><h4>Komponenty a CLI</h4><p>Grafický (Figma) vs softvérový (React). Jazyk = pravidlá, systém = knižnica. Atomic Design. CLI: --help, stdout/stderr, exit 0, ticho pri úspechu, dry-run.</p></div>
+<div class="card"><h4>Norman: pojmy (P1)</h4><p>označovače, umožnenia, obmedzenia (fyzické, logické, kultúrne), prirodzené mapovanie, spätná väzba, štandardy</p></div>
+<div class="card"><h4>Norman: 7 princípov (P3)</h4><p>vedomosti vo svete aj v hlave · zjednodušiť úlohy · zviditeľniť a preklenúť priepasti · mapovanie · obmedzenia · návrh pre chyby · štandardizovať</p></div>
+<div class="card"><h4>7 fáz a priepasti</h4><p>cieľ → plán → špecifikácia → vykonanie | vnímanie → interpretácia → porovnanie. Preklenutie: označovače, obmedzenia, mapovanie, spätná väzba, štandardy, metafory</p></div>
+<div class="card"><h4>Štýly interakcie (P2)</h4><p>dávkové · riadkové · celoobrazovkové · formuláre · menu · GUI (WIMP) · objektovo-orientované (ikony) · nové alternatívy · AI. Symboly: podobnosť, analógia, metafora, ľubovoľné</p></div>
+<div class="card"><h4>Procesor a zákony (P3)</h4><p>P1 vnemový zrýchľuje intenzita · P2 špecifickosť kódovania · P3 diskriminačný · P4 kognitívny zrýchľuje úsilie a prax. Fitts: veľký a blízko naraz nejde. Hick: viac možností = pomalšie</p></div>
+<div class="card"><h4>4 modely</h4><p>mentálny (používateľ) · konceptuálny UI (pohľad používateľa) · konceptuálny systému (programátor) · interakcie (priebeh dialógu)</p></div>
+<div class="card"><h4>Konceptuálny model UI</h4><p>úlohy · objekty · vzťahy · atribúty · akcie · akcie nad viacerými objektmi · pojmy. Bez implementačných detailov</p></div>
+<div class="card"><h4>Výskum a doména</h4><p>ČO, KTO, KDE. Hodnota domény: účel, hodnoty, funkcie. Analýza úloh: rozsah → dáta → zoznamy → opis → overenie</p></div>
+<div class="card"><h4>Scenáre</h4><p>PP01: Ako … chcem …, aby … Hlavný: východisko, kroky, výsledok kroku, koncový stav. Mapa: kroky zľava doprava, pod nimi výsledok, otázky, problémy</p></div>
+<div class="card"><h4>Použiteľnosť</h4><p>naučiteľnosť · efektívnosť · zapamätateľnosť · chyby · spokojnosť. Doménová: obsah, špecifickosť, konzistentnosť, jazyk, chyby</p></div>
+<div class="card"><h4>10 heuristík</h4><p>stav · svet · kontrola · konzistentnosť · prevencia · rozpoznanie · flexibilita · minimalizmus · chyby · dokumentácia</p></div>
+<div class="card"><h4>Hodnotenie (P6)</h4><p>inšpekcia: kognitívny priechod (4 otázky), heuristická evaluácia, guidelines. Testovanie: lab, terén, vzdialené, guerilla. Experiment: A/B, split URL, multivariačný</p></div>
+<div class="card"><h4>SUS a účastníci</h4><p>X = Σnepárne − 5, Y = 25 − Σpárne, (X + Y) × 2,5. 0–100, nie percento. Kvalitatívny test ~5 na skupinu a iteráciu</p></div>
+<div class="card"><h4>Layout (P7)</h4><p>hierarchia: veľkosť, kontrast, poloha, priestor, opakovanie. Gestalt: blízkosť, podobnosť, oblasť, kontinuita, figúra. Vnútorný ≤ vonkajší. F a Z. Breakpoint z obsahu</p></div>
+<div class="card"><h4>Web (P9)</h4><p>HTML = štruktúra a význam. Kaskáda: zdroj, špecifickosť, poradie. BEM. Flex 1D, grid 2D. A11y: sémantika, klávesnica, label, alt, kontrast, ARIA</p></div>
+<div class="card"><h4>Komponenty a CLI</h4><p>grafický (Figma) vs softvérový (React). Jazyk = spôsob komunikácie, systém = jeho realizácia. Unix: McIlroy, Postel, engine/rozhranie, filter, source, sink</p></div>
 </div>
 </div></section>
 
